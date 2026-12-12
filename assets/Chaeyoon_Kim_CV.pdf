@@ -49,21 +49,21 @@ endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://engine-ai-hackathon-frontend.vercel.app/)
+/S /URI /Type /Action /URI (https://github.com/chaeyoonakim/endo-loop)
 >> /Border [ 0 0 0 ] /Rect [ 68.69291 618.8901 120.9099 630.1701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://huggingface.co/spaces/chaeyoona/noteguard-agent)
+/S /URI /Type /Action /URI (https://github.com/chaeyoonakim/noteguard-agent)
 >> /Border [ 0 0 0 ] /Rect [ 68.69291 578.0901 120.3929 589.3701 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://nhs-policy-navigator.vercel.app/)
+/S /URI /Type /Action /URI (https://github.com/chaeyoonakim/nhs-policy-navigator)
 >> /Border [ 0 0 0 ] /Rect [ 68.69291 537.2901 167.9381 548.5701 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -143,7 +143,7 @@ endobj
 endobj
 21 0 obj
 <<
-/Author (Chaeyoon Kim) /CreationDate (D:20261212110343+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261212110343+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Chaeyoon Kim) /CreationDate (D:20261212110550+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261212110550+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Chaeyoon Kim - CV) /Trapped /False
 >>
 endobj
@@ -184,27 +184,27 @@ xref
 0000000693 00000 n 
 0000000876 00000 n 
 0000001111 00000 n 
-0000001311 00000 n 
-0000001518 00000 n 
-0000001711 00000 n 
-0000001925 00000 n 
-0000002117 00000 n 
-0000002368 00000 n 
-0000002618 00000 n 
-0000002836 00000 n 
-0000003123 00000 n 
-0000003410 00000 n 
-0000003690 00000 n 
-0000003943 00000 n 
-0000004013 00000 n 
-0000004297 00000 n 
-0000004371 00000 n 
-0000008077 00000 n 
-0000011860 00000 n 
+0000001304 00000 n 
+0000001503 00000 n 
+0000001708 00000 n 
+0000001922 00000 n 
+0000002114 00000 n 
+0000002365 00000 n 
+0000002615 00000 n 
+0000002833 00000 n 
+0000003120 00000 n 
+0000003407 00000 n 
+0000003687 00000 n 
+0000003940 00000 n 
+0000004010 00000 n 
+0000004294 00000 n 
+0000004368 00000 n 
+0000008074 00000 n 
+0000011857 00000 n 
 trailer
 <<
 /ID 
-[<d0687cc90cba996a29da558c88828f9b><d0687cc90cba996a29da558c88828f9b>]
+[<552eaaf90de120c311f15712aba7dc02><552eaaf90de120c311f15712aba7dc02>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 21 0 R
@@ -212,5 +212,5 @@ trailer
 /Size 26
 >>
 startxref
-14197
+14194
 %%EOF
