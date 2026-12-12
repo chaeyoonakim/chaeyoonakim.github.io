@@ -95,7 +95,7 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "model in Python and Excel, with Tableau outputs that prioritised under-doctored deaneries during the 2024 "
     f"{link('British Medical Association (BMA)', 'https://www.bma.org.uk/about-us/about-the-bma/how-we-work/bma-governance')} resident doctors’ industrial action negotiations, and "
     f"again in 2026 after the {link('Government’s June 2026 offer', 'https://www.gov.uk/government/publications/government-offer-to-resident-doctors-june-2026/offer-to-bma-uk-resident-doctors-committee-june-2026-accessible-version')}.",
-    "Lead Developer for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
+    "Data Scientist and Community Pharmacy modelling workstream lead for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
     "Model (BCM) governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK "
     f"Government’s {link('10-Year Health Plan', 'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future')} (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
     f"and Social Care (DHSC) and NHSE policy leads on the response to {link('National Audit Office (NAO) Recommendations', 'https://www.nao.org.uk/reports/nhs-englands-modelling-for-the-long-term-workforce-plan/')} "
