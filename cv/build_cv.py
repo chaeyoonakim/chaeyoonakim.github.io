@@ -1,6 +1,7 @@
 """Build the downloadable CV PDF (cv/Chaeyoon_Kim_CV.pdf).
 
-The content mirrors cv/index.html (the /cv page), so update both when the CV changes.
+This is a condensed version of cv/index.html (the /cv page), so update both when
+the CV changes. The PDF is public and includes contact details.
 
 Usage (from the repository root):
     pip install reportlab

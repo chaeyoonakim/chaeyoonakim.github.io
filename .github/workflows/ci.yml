@@ -23,9 +23,9 @@ jobs:
       - name: Check output exists
         run: test -f _site/index.html
 
-      - name: Check About statement and CV page
+      - name: Check statement and CV page
         run: |
-          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML in #about"; exit 1; }
+          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML on the homepage"; exit 1; }
           test -f _site/cv/index.html || { echo "/cv page missing"; exit 1; }
           test -f _site/cv/Chaeyoon_Kim_CV.pdf || { echo "CV PDF missing"; exit 1; }
           test ! -e _site/cv/build_cv.py || { echo "build_cv.py should not be published"; exit 1; }
