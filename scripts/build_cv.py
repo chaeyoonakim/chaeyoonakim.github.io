@@ -94,20 +94,21 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "model using Python and Excel, presenting Tableau outputs that informed prioritisation for under-doctored "
     "deaneries during 2024 BMA industrial action negotiations.",
     "Lead Developer for the 10-Year Workforce Plan modelling under NHS England’s Business Critical Model (BCM) "
-    "governance: validating the model’s key assumptions in Python and PySpark, working with Department of Health "
-    "and Social Care and NHS England policy leads to shape the response to National Audit Office recommendations, "
-    "and presenting model components to the External Scrutiny Panel.",
+    "governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK Government’s "
+    "10 Year Health Plan (Jul 2025) into workforce modelling, working with Department of Health and Social Care and "
+    "NHS England policy leads on the response to National Audit Office Recommendations 1–5, and presenting model "
+    "components to the External Scrutiny Panel.",
     "Manage the project’s dedicated Azure Data Lake Storage (ADLS Gen2) and Databricks clusters, coordinating with "
     "UDAL Data Engineers on secure environments; co-led the migration of legacy PySpark pipelines off deprecated DBFS "
     "onto Entra-secured Data Lake containers and coordinated Windows 11 migration testing to protect model continuity.",
     "Led the transition of legacy Excel workforce models into automated Databricks and Python pipelines with "
     "documented assumptions, strengthened data lineage and peer-reviewed Git version control; refactored the Python "
     "codebase to cut model runtime by around half and enable cross-functional teams to extend it.",
-    "As Community Pharmacy modelling workstream lead, coordinated a dozen stakeholder groups — including "
-    "pharmacy Deans and Chief Pharmaceutical Officers — into a single delivery scope; launched a Pythonised "
-    "supply-and-demand model within six months, secured the model SRO’s approval despite late changes to "
-    "baseline and counterfactual assumptions, and presented it at the national consultation on Community Pharmacy "
-    "workforce interventions.",
+    "As Community Pharmacy modelling workstream lead, rebuilt the Excel-based demand and supply Business Critical "
+    "Model in Python/PySpark and integrated it into the Core Python Model, modelling automation, independent "
+    "prescribing, contract-framework clinical services, self-care and vaccination skill-mix; secured formal SRO "
+    "approval (Dec 2024) to retire the Excel model, and supported the national consultation that refreshed the "
+    "baseline from 2021/22 to 2023/24.",
     "Designed an NLTK-based sentiment-analysis pipeline for the Reporting, Insights, Publications and Transparency "
     "programme and contributed to a paper on insights maturity for the CEO’s office and Board; applied NLP and "
     "sentiment analysis to meeting transcripts to assess staff views on organisational change and "
@@ -118,65 +119,56 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "coding best practices across the modelling team.",
 ])
 entry("Junior Data Scientist – Health Education England (London, UK)", "Jun 2022 – Mar 2024", [
+    "From Nov 2023, worked on refreshing the model underpinning the NHS Long Term Workforce Plan; moved to NHS "
+    "England in continuous employment through the Apr 2024 HEE–NHS England merger.",
     "Maintained a pythonised geo-spatial analysis and produced Tableau dashboards analysing clinical placement "
     "capacity, workforce supply trends and geographic demand across 65 medical specialties for the HEE Board’s "
     "tariff-funding review, advising medical Deans on redistributing specialty training posts and informing NHS "
     "England’s recommendations to the Office for Students on new dental school places.",
-    "Supported R programming capability to predict a complex birth delivery on planning maternity labour services, "
-    "with source data from Royal College of Obstetricians and Gynaecologists (RCOG) statisticians.",
-    "Collaborated with Data Engineering and Product teams using Jira/Agile framework to manage project timelines.",
+    "Supported R modelling to predict complex birth deliveries for maternity service planning, and collaborated "
+    "with Data Engineering and Product teams using Jira/Agile.",
 ])
 entry("Data Manager – UCL Great Ormond Street Institute of Child Health (London, UK)", "Apr 2022 – Jun 2022", [
-    "Collaborated with bioinformaticians and statisticians on the GSK Sotrovimab Covid-19 study, cleaning and "
-    "transforming lab data.",
-    "Designed a MySQL server for secure data transfers from entry points.",
+    "Cleaned and transformed lab data for the GSK Sotrovimab Covid-19 study, and designed a MySQL server for "
+    "secure data transfers.",
 ])
 entry("Engineer – Samsung Electronics, Foundry Business (Gyeonggi-do, South Korea)", "Jul 2011 – Jan 2018", [
-    "Operated Chemical Vapour Deposition (CVD) equipment in 24/7 shift operations for high-volume 32/28nm and "
-    "14/10nm semiconductor production, and supported set-up and ramp-up of a new 7/10nm line.",
-    "Established maintenance SOPs and data-driven part-replacement criteria by evaluating correlations between "
-    "plasma process parameters and component condition.",
-    "Derived optimal process conditions through simulation built on deposition and clean measurements, suppressing "
-    "particle generation and improving yield.",
+    "Operated Chemical Vapour Deposition (CVD) equipment in 24/7 high-volume 32/28nm and 14/10nm production and "
+    "supported the ramp-up of a new 7/10nm line; set data-driven maintenance SOPs and part-replacement criteria from "
+    "plasma process correlations, and derived optimal process conditions that reduced particles and improved yield.",
     "Owned equipment asset and standards management on the Equipment Engineering System (EES): built gas and "
-    "chemical usage metering and monitoring that detected unnecessary utility consumption and cut costs; "
-    "with EES Master privileges, configured thin-film unit-process alarms and implemented Tool-to-Tool "
-    "Matching (TTTM).",
+    "chemical usage monitoring that cut unnecessary utility costs, configured thin-film process alarms and "
+    "implemented Tool-to-Tool Matching (TTTM).",
 ])
 
 sec("PROJECTS")
-story.append(Paragraph("Strategic planning:", sub))
-story.append(Paragraph(b("10-Year Workforce Plan modelling:",
-    "Working with a multidisciplinary group to refresh and refine the NHS Long-Term Workforce Plan modelling "
-    "(published in Jun 2022), incorporating National Audit Office feedback."), bullet, bulletText="-"))
 story.append(Paragraph("AI &amp; Machine Learning engineering:", sub))
 for lbl, txt in [
     (link("Endo Loop:", "https://engine-ai-hackathon-frontend.vercel.app/"), "Co-built a non-diagnostic, at-home pattern journal for endometriosis and chronic pelvic pain, "
      "combining voice or manual symptom logs with wearable signals in a deterministic, safety-guarded pattern "
-     "engine; awarded 4th place at the eMed and OpenAI Reimagine Health "
-     "hackathon (Jul 2026)."),
+     "engine; placed 5th out of 75 entries at the eMed and OpenAI Reimagine Health hackathon (Jul 2026)."),
     (link("NoteGuard:", "https://huggingface.co/spaces/chaeyoona/noteguard-agent"), "Built a trust layer for clinical AI: a LangGraph agent that de-identifies NHS "
      "clinical free-text before any model sees it, so an LLM can safely draft discharge summaries with a measured "
      "residual-PII trust score; built at the {Tech: Europe} London AI Hackathon (Jun 2026)."),
-    (link("NHS Policy Navigator:", "https://nhs-policy-navigator.vercel.app/"), "Built an adaptive Retrieval-Augmented Generation pipeline over the published 10-Year "
-     "Health Plan and public NHS news feeds at the MongoDB Agentic Evolution Hackathon (May 2026), then refined it "
-     "with a working group through a spec-driven development cycle at near-zero infrastructure cost."),
-    ("Pharmacy First agent:", "Presented an LLM-powered analysis about NHS Pharmacy operation with open source "
-     "at PyConUK, NHS RPySOC conference, and Health and Care Analytics (HACA) conference 2025."),
-    ("Reducing the missed NHS appointments:", "Proposed a ML solution to reduce the millions costs and increasing "
-     "waitlists for a hackathon challenge set by the Number 10 Downing Street data science team (Sep 2025)."),
-    ("AI for NHS Healthcare professionals:", "Co-developed a multilingual “NHS Career Coach” on Azure AI Foundry "
-     "that retrieves and cites Health Education England careers content and adapts its guidance to user personas; "
-     "awarded 2nd place at the NHS England, Microsoft and Kainos Hack for Health hackathon (Nov 2024)."),
-    ("Integrated Operational Pressures Escalation Level (OPEL) prediction:", "Demonstrated ML models on NHS "
-     "Federated Data Platform during a hackathon operated by Palantir Technologies and KPMG (Nov 2024)."),
+    (link("NHS Policy Navigator:", "https://nhs-policy-navigator.vercel.app/"), "Built an adaptive Retrieval-Augmented Generation pipeline over the 10 Year "
+     "Health Plan at the MongoDB Agentic Evolution Hackathon (May 2026); moved it to an NHS tenant on a free-tier "
+     "design and presented the MVP to around 30 NHS England data, engineering and product colleagues (Jul 2026)."),
+    ("NHS Career Coach:", "Led a team of five at the NHS England, Microsoft and Kainos Hack for Health (Nov 2024), "
+     "designing the prompt flow and Azure AI Foundry back end for a multilingual RAG chatbot over Health Education "
+     "England careers content, with Azure Content Safety screening; placed 2nd out of 10 teams."),
+    ("Other hackathons:", "a machine-learning solution for missed NHS appointments (No. 10 Downing Street data "
+     "science challenge, Sep 2025) and OPEL prediction on the NHS Federated Data Platform (Palantir and KPMG, Nov 2024)."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
-story.append(Paragraph("Teaching and outreach:", sub))
-story.append(Paragraph(b("AI Engineering training programme:",
-    "Designed and delivered a training programme for learners from undergraduates to NHS analysts and clinicians, "
-    "teaching reproducible software engineering, responsible AI and governance principles using open-source NHS "
-    "datasets; accepted as a peer-reviewed oral presentation in computer science education."), bullet, bulletText="-"))
+story.append(Paragraph("Talks:", sub))
+for lbl, txt in [
+    ("EKC 2026, Toulouse (Jul 2026):", "peer-reviewed talk “From Guardrails to Governance: Teaching Reasoning About "
+     "AI-Assisted Code in Safety-critical Contexts”, on an AI Engineering mentoring programme built on open NHS data."),
+    ("NHS-R / NHS.pycom and HACA:", "“Enhancing Analytics: Move from Excel to Python” (Oct 2023); “Design a model "
+     "for Community pharmacy workforce with open source data” (RPySOC, Nov 2025); oral presentation and LLM-agent "
+     "poster on pharmacy open data at the Health and Care Analytics Conference 2025; also presented at PyCon UK."),
+]:
+    story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 story.append(Paragraph("Research and publication:", sub))
 story.append(Paragraph(
     "Developed R and Python conversion code for a textbook, &lt;Foundations of Programming, Statistics, and Machine "
@@ -192,42 +184,47 @@ sec("EDUCATION")
 entry("MSc Data Science (Distinction) – City St George’s, University of London (London, UK)",
       "Sep 2020 – Oct 2021", [
     "Ranked 1st on the global leaderboard of the International Semantic Web Conference (ISWC) 2021 SMART Challenge "
-    "as a sole entrant with CitySAT, a two-stage hybrid system using Logistic Regression for answer category and "
-    "literal types and a Multi-Layer Perceptron over ~760 DBpedia ontology classes; achieved 98.4% accuracy and "
-    "84.2% NDCG@5 on the official test set, and delivered an oral presentation and a poster at ISWC in October 2021.",
+    "with CitySAT: on CPU-only infrastructure, a two-stage Logistic Regression and Multi-Layer Perceptron system "
+    "(selected after benchmarking against SVMs) over ~46,000 questions and ~760 DBpedia ontology classes; achieved "
+    "98.4% accuracy and 84.2% NDCG@5 on the official test set, with an oral presentation and poster at ISWC 2021.",
 ])
-entry("PGCert. Data Analytics – University of Sheffield (Sheffield, UK)", "Sep 2018 – Jul 2020", [
-    b("Modules include", "Computer Security and Forensics, Machine Learning and Adaptive Intelligence, Statistical "
-      "Data Science in R."),
-])
-entry("BSc Electronic Engineering – Kyungpook National University (Daegu, South Korea)", "Mar 2007 – Aug 2011", [
-    b("Modules include", "Electronic Engineering Lab (MATLAB), Calculus, Numerical Analysis."),
-])
+entry("PGCert. Data Analytics – University of Sheffield (Sheffield, UK)", "Sep 2018 – Jul 2020", [])
+entry("BSc Electronic Engineering – Kyungpook National University (Daegu, South Korea)", "Mar 2007 – Aug 2011", [])
+
 sec("CERTIFICATIONS")
 entry("Certified AI Ethicist (CAIE) – oxethica", "Apr 2026", [
     f"Certified by oxethica ({link('credential', 'https://www.virtualbadge.io/certificate-validator?credential=1e3d9a6e-545f-43de-b0e3-8bd943998155')}).",
 ])
 entry("Oxford AI Ethics, Regulation and Compliance Programme – Saïd Business School, University of Oxford",
       "Mar 2026", [
-    f"Completed the programme ({link('credential', 'https://certify.sbs.ox.ac.uk/22a357d7-9ddb-483c-bdf4-9cf8ed2d355f')}); published the reflective article "
+    f"Completed with Distinction ({link('credential', 'https://certify.sbs.ox.ac.uk/22a357d7-9ddb-483c-bdf4-9cf8ed2d355f')}); published the reflective article "
     f"“{link('Stepping back from my technical day-to-day and into history, philosophy and regulation', 'https://www.sbs.ox.ac.uk/oxford-experience/blogs/chaeyoon-kim/stepping-back-my-technical-day-day-and-history-philosophy-and-regulation')}” "
     "on the Saïd Business School Oxford Experience blog.",
+    "NHS-funded courses: Artificial Neural Networks, Machine Learning and Deep Thinking (NobleProg, 2026); NLP in R "
+    "(University of Edinburgh, 2025); Business Analysis for Project Managers (QA, 2025).",
 ])
 
-sec("VOLUNTEERING")
-story.append(Paragraph(b("The UK-Korea Global Health Forum working group:",
-    "organised a conference with senior researchers at the London School of Hygiene &amp; Tropical Medicine (LSHTM)."),
-    plain))
-story.append(Paragraph(b("Professional Mentor at the University of Greenwich, and City St George’s, University of London:",
-    "supported early career interview preparation for 3+ years; recognised at City St George’s 2025 Professional "
-    f"Mentoring Awards and featured in the alumni article “{link('A great mentor is both generous and curious', 'https://blogs.city.ac.uk/city-alumni/2025/10/28/celebrating-professional-mentoring-a-great-mentor-is-both-generous-and-curious/')}”."), plain))
-story.append(Paragraph(b("Global Ambassador at LangChain:",
-    "hosted technical meetups and organised a hackathon in central London; collaborated with AI builder "
-    "communities across North and South America (including Halifax and Buenos Aires) in 2025, and with engineering "
-    "communities across Europe (including Amsterdam, Munich, Zurich, Stockholm and Paris) in 2026."), plain))
-story.append(Paragraph(b("Conference and community organiser:",
-    "volunteered at PyCon UK and other leading UK technology conferences; planned or helped run local meetups "
-    "ranging from 50 to 600+ attendees."), plain))
+sec("MENTORING, OUTREACH AND COMMUNITY")
+for lbl, txt in [
+    ("Professional Mentor, City St George’s and University of Greenwich (2024 – 2026):",
+     "a mentee on City’s Professional Mentoring Programme in 2022, then a mentor from Jan 2024, supporting interview "
+     "preparation and data and AI careers; commended at City St George’s 2025 Professional Mentoring Awards and "
+     f"featured in the alumni article “{link('A great mentor is both generous and curious', 'https://blogs.city.ac.uk/city-alumni/2025/10/28/celebrating-professional-mentoring-a-great-mentor-is-both-generous-and-curious/')}”; "
+     "mentor on Greenwich’s NextGen AI Mentoring Programme (2026) and registered on the NHS England Mentoring Hub."),
+    ("AI Engineering training programme:", "designed and delivered a training programme for mentees from "
+     "undergraduates to NHS analysts and clinicians, teaching reproducible software engineering and responsible AI "
+     "on open NHS datasets; coached two mentees from first Git set-up to 5th of 75 entries at a hackathon (Jul 2026)."),
+    ("School outreach, Inspiring the Future (Oct 2023 – Jul 2026):", "11 career activities, 35 volunteering hours "
+     "and 2,525 students reached across London schools, including a hands-on AI-safety demo of NoteGuard."),
+    ("LangChain Ambassador (2025 – 2026):", "one of the programme’s earliest ambassadors in Europe; founded and led "
+     "the “LangChain in London” community (May 2025 – Mar 2026), hosting technical meetups and a community AI "
+     "hackathon with partners including Microsoft, SurrealDB, loveholidays and Fetch.ai; collaborated with AI "
+     "builder communities in the Americas and across Europe."),
+    ("Conference and community organiser:", "volunteered at PyCon UK and other UK technology conferences, planned or "
+     "helped run meetups of 50 to 600+ attendees, and organised a UK–Korea Global Health Forum conference with LSHTM "
+     "researchers."),
+]:
+    story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 
 out = sys.argv[1] if len(sys.argv) > 1 else "assets/Chaeyoon_Kim_CV.pdf"
 doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=M - 6, rightMargin=M - 6,
