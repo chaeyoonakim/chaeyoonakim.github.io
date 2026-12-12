@@ -28,6 +28,7 @@ jobs:
           test -f _site/cv/index.html || { echo "/cv page missing"; exit 1; }
           test -f _site/projects/index.html || { echo "/projects page missing"; exit 1; }
           grep -q 'project-card' _site/projects/index.html || { echo "No project cards on /projects"; exit 1; }
+          grep -q 'location.replace("/projects")' _site/index.html || { echo "/#projects no longer forwards to /projects"; exit 1; }
           ! grep -q 'class="project-card' _site/index.html || { echo "Project cards should not be on the homepage"; exit 1; }
 
       - name: Check the PDF CV and its script are not committed

@@ -2,6 +2,10 @@
 layout: default
 title: Home
 ---
+<script>
+  // The old /#projects address now lives on its own page
+  if (location.hash === "#projects") location.replace("/projects");
+</script>
 <section class="section" id="home" style="border-top:none; padding-top:6rem; padding-bottom:6rem;">
   <p class="section-label">EST. — Data Scientist in London</p>
   <h1 class="display-heading">Chaeyoon<br>Kim.</h1>

@@ -36,7 +36,7 @@ Gemfile                  # github-pages gem, for local preview
 | Route | Source | Content |
 |-------|--------|---------|
 | `/` | `index.html` | Hero with links (`#home`), Summary (`#summary`), statement (`#statement`) |
-| `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects" |
+| `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects". The old `/#projects` address forwards here |
 | `/cv` | `cv/index.html` | Experience, projects, education, certifications, community |
 | `/writing` | `writing.html` | All writing, in two groups |
 | `/:year/:month/:day/:title/` | `_posts/*.md` | One writing entry |
