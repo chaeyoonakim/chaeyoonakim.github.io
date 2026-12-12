@@ -92,8 +92,8 @@ sec("EXPERIENCE")
 entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     f"For the {link('distribution of medical specialty training', 'https://www.hee.nhs.uk/our-work/doctors-training/addressing-health-inequalities-distribution-medical-specialty-training-programme')} programme, redesigned the CT1 "
     "training-place allocation methodology from a weighted multi-criteria model into a rule-based "
-    "model in Python and Excel, with Tableau outputs that prioritised under-doctored deaneries during the 2024 "
-    f"{link('British Medical Association (BMA)', 'https://www.bma.org.uk/about-us/about-the-bma/how-we-work/bma-governance')} resident doctors’ industrial action.",
+    "model in Python and Excel, with Tableau outputs that prioritised under-doctored deaneries during the 2024 and "
+    f"2026 {link('British Medical Association (BMA)', 'https://www.bma.org.uk/about-us/about-the-bma/how-we-work/bma-governance')} resident doctors’ industrial action negotiations.",
     "Lead Developer for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
     "Model (BCM) governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK "
     f"Government’s {link('10-Year Health Plan', 'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future')} (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
