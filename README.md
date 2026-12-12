@@ -125,7 +125,7 @@ it describes a LinkedIn article.
 
 A PDF version and its script (`cv/build_cv.py`) are kept on the author's machine only. Both
 are listed in `.gitignore`, so they are not committed or published, and the PDF may differ
-from the web page.
+from the web page. Because Git does not track them, keep your own backup.
 
 ## Preview, checks and deployment
 
