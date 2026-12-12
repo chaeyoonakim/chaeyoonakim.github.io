@@ -166,7 +166,7 @@ for lbl, txt in [
      "AI-Assisted Code in Safety-critical Contexts”, on an AI Engineering mentoring programme built on open NHS data."),
     ("NHS-R / NHS.pycom and HACA:", "“Enhancing Analytics: Move from Excel to Python” (Oct 2023); “Design a model "
      "for Community pharmacy workforce with open source data” (RPySOC, Nov 2025); oral presentation and LLM-agent "
-     "poster on pharmacy open data at the Health and Care Analytics Conference 2025; also presented at PyCon UK."),
+     "poster on pharmacy open data at the Health and Care Analytics Conference 2025."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 story.append(Paragraph("Research and publication:", sub))
@@ -213,15 +213,15 @@ for lbl, txt in [
      "mentor on Greenwich’s NextGen AI Mentoring Programme (2026) and registered on the NHS England Mentoring Hub."),
     ("AI Engineering training programme:", "designed and delivered a training programme for mentees from "
      "undergraduates to NHS analysts and clinicians, teaching reproducible software engineering and responsible AI "
-     "on open NHS datasets; coached two mentees from first Git set-up to 5th of 75 entries at a hackathon (Jul 2026)."),
+     "on open NHS datasets; coached two mentees from first-time Git and Codex set-up to 5th of 75 entries with Endo Loop (Jul 2026)."),
     ("School outreach, Inspiring the Future (Oct 2023 – Jul 2026):", "11 career activities, 35 volunteering hours "
      "and 2,525 students reached across London schools, including a hands-on AI-safety demo of NoteGuard."),
     ("LangChain Ambassador (2025 – 2026):", "one of the programme’s earliest ambassadors in Europe; founded and led "
      "the “LangChain in London” community (May 2025 – Mar 2026), hosting technical meetups and a community AI "
      "hackathon with partners including Microsoft, SurrealDB, loveholidays and Fetch.ai; collaborated with AI "
      "builder communities in the Americas and across Europe."),
-    ("Conference and community organiser:", "volunteered at PyCon UK and other UK technology conferences, planned or "
-     "helped run meetups of 50 to 600+ attendees, and organised a UK–Korea Global Health Forum conference with LSHTM "
+    ("Conference and community organiser:", "volunteered at PyCon UK 2025, PyData London 2026 and other UK technology "
+     "conferences, planned or helped run meetups of 50 to 600+ attendees, and organised a UK–Korea Global Health Forum conference with LSHTM "
      "researchers."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
