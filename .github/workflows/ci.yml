@@ -12,23 +12,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.3"
-          bundler-cache: true
-
+      # The same builder GitHub Pages uses to publish this branch
       - name: Build site
-        run: bundle exec jekyll build
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
 
       - name: Check output exists
         run: test -f _site/index.html
 
-      - name: Check About statement and CV page
+      - name: Check statement and CV page
         run: |
-          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML in #about"; exit 1; }
+          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML on the homepage"; exit 1; }
           test -f _site/cv/index.html || { echo "/cv page missing"; exit 1; }
-          test -f _site/cv/Chaeyoon_Kim_CV.pdf || { echo "CV PDF missing"; exit 1; }
-          test ! -e _site/cv/build_cv.py || { echo "build_cv.py should not be published"; exit 1; }
+
+      - name: Check the PDF CV and its script are not committed
+        run: |
+          tracked=$(git ls-files 'cv/*.pdf' cv/build_cv.py)
+          test -z "$tracked" || { echo "Should stay local only: $tracked"; exit 1; }
 
       - name: Check project thumbnails
         run: |

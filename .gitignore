@@ -23,5 +23,10 @@ vendor/bundle/
 Thumbs.db
 .DS_Store
 
+# CV PDF and its build script stay on the local machine
+cv/build_cv.py
+cv/*.pdf
+__pycache__/
+
 # IntelliJ IDEA
 .idea/*

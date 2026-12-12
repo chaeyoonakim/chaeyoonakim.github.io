@@ -47,7 +47,7 @@ and are published in my repositories:
 | 2 | Naive Bayes vs logistic regression: CIFAR-10 cat vs dog | [inm431-inm427-machine-learning-neural-computing](https://github.com/chaeyoonakim/inm431-inm427-machine-learning-neural-computing) | 2021 | Binary image classification |
 | 3 | SVM vs MLP (with a CNN reference): CIFAR-10 | same repository | 2021 | Binary and 10-class image classification |
 | 4 | **CitySAT**: semantic answer-type prediction | [smart-2021-at-answer-type-prediction](https://github.com/chaeyoonakim/smart-2021-at-answer-type-prediction) | 2021 | Multi-class classification and ranking |
-| 5 | Missed-appointment (DNA) risk model | [hack-the-state-reduce-non-attended-hospital-appointments](https://github.com/chaeyoonakim/hack-the-state-reduce-non-attended-hospital-appointments) | 2025 | Binary risk prediction |
+| 5 | Missed-appointment (DNA) risk model | private repository | 2025 | Binary risk prediction |
 
 **Out of scope:**
 - **Generative and LLM systems** (RAG agents, chatbots, LLM classifiers), which need

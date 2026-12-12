@@ -16,4 +16,4 @@ collections:
   about:
     output: false
 
-exclude: ['README.md', 'Gemfile.lock', 'Gemfile', 'Rakefile', 'vendor', 'cv/build_cv.py']
+exclude: ['README.md', 'Gemfile.lock', 'Gemfile', 'Rakefile', 'vendor', 'cv/build_cv.py', 'cv/Chaeyoon_Kim_CV.pdf']

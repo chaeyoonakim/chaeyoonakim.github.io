@@ -68,8 +68,8 @@ turn out to use a different definition.
 **Setting.** A hackathon challenge set by the No. 10 data science team: predict which
 hospital outpatient appointments would be missed, so that support could reach patients
 in time. The dataset had just under **500,000 appointment rows** and around 300 columns.
-The code is on
-[GitHub](https://github.com/chaeyoonakim/hack-the-state-reduce-non-attended-hospital-appointments).
+The code is in a
+private repository.
 
 **Target.** Of seven `DNA_DESCRIPTION` values, "Seen" and "Arrived late but was seen"
 became *attended*, and "Did not attend" and "Arrived late and could not be seen" became
