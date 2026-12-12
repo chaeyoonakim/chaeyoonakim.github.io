@@ -171,8 +171,8 @@ for lbl, txt in [
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 story.append(Paragraph("Research and publication:", sub))
 story.append(Paragraph(
-    "Developed R and Python conversion code for a textbook, &lt;Foundations of Programming, Statistics, and Machine "
-    "Learning for Business Analytics&gt; (published in Apr 2023), then co-authored a translated edition in Korean "
+    "Developed R and Python conversion code for a textbook, "
+    f"&lt;{link('Foundations of Programming, Statistics, and Machine Learning for Business Analytics', 'https://www.sagepub.com/shop/buy-a-book/foundations-of-programming-statistics-and-machine-learning-for-business-analytics-1-280517')}&gt; (published in Apr 2023), then co-authored a translated edition in Korean "
     "(published in Feb 2025).", bullet, bulletText="-"))
 story.append(Paragraph(
     "Kim, C. and Jiménez-Ruiz, E. (2022) "
