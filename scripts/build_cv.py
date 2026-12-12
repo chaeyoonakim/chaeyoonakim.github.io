@@ -95,8 +95,8 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "deaneries during 2024 BMA industrial action negotiations.",
     "Lead Developer for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
     "Model (BCM) governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK "
-    "Government’s 10-Year Health Plan (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
-    "and Social Care (DHSC) and NHSE policy leads on the response to National Audit Office (NAO) Recommendations "
+    f"Government’s {link('10-Year Health Plan', 'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future')} (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
+    f"and Social Care (DHSC) and NHSE policy leads on the response to {link('National Audit Office (NAO) Recommendations', 'https://www.nao.org.uk/reports/nhs-englands-modelling-for-the-long-term-workforce-plan/')} "
     "1–5, and presenting model components to the External Scrutiny Panel.",
     "Manage the project’s dedicated Azure Data Lake Storage (ADLS Gen2) and Databricks clusters, coordinating with "
     "UDAL Data Engineers on secure environments; co-led the migration of legacy PySpark pipelines off deprecated DBFS "
@@ -119,7 +119,7 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "coding best practices across the modelling team.",
 ])
 entry("Junior Data Scientist – Health Education England (London, UK)", "Jun 2022 – Mar 2024", [
-    "From Nov 2023, worked on refreshing the model underpinning the NHS Long Term Workforce Plan (LTWP); moved to "
+    f"From Nov 2023, refreshed the model underpinning the {link('NHS Long Term Workforce Plan', 'https://www.england.nhs.uk/publication/nhs-long-term-workforce-plan/')} (LTWP); moved to "
     "NHSE in continuous employment through the Apr 2024 Health Education England (HEE)–NHSE merger.",
     "Maintained a pythonised geo-spatial analysis and produced Tableau dashboards analysing clinical placement "
     "capacity, workforce supply trends and geographic demand across 65 medical specialties for the HEE Board’s "
