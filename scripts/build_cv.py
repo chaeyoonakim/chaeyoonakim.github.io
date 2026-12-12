@@ -90,9 +90,10 @@ story.append(Paragraph(
 
 sec("EXPERIENCE")
 entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
-    "Redesigned the CT1 training-place allocation methodology from a weighted multi-criteria model into a rule-based "
-    "model using Python and Excel, presenting Tableau outputs that informed prioritisation for under-doctored "
-    "deaneries during 2024 BMA industrial action negotiations.",
+    f"For the {link('distribution of medical specialty training', 'https://www.hee.nhs.uk/our-work/doctors-training/addressing-health-inequalities-distribution-medical-specialty-training-programme')} programme, redesigned the CT1 "
+    "training-place allocation methodology from a weighted multi-criteria model into a rule-based "
+    "model in Python and Excel, with Tableau outputs that prioritised under-doctored deaneries during the 2024 "
+    "BMA industrial action.",
     "Lead Developer for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
     "Model (BCM) governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK "
     f"Government’s {link('10-Year Health Plan', 'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future')} (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
@@ -123,7 +124,7 @@ entry("Junior Data Scientist – Health Education England (London, UK)", "Jun 20
     "NHSE in continuous employment through the Apr 2024 Health Education England (HEE)–NHSE merger.",
     "Maintained a pythonised geo-spatial analysis and produced Tableau dashboards analysing clinical placement "
     "capacity, workforce supply trends and geographic demand across 65 medical specialties for the HEE Board’s "
-    "tariff-funding review, advising medical Deans on redistributing specialty training posts and informing NHSE’s "
+    "tariff-funding review, advising medical Deans on the distribution of specialty training posts and informing NHSE’s "
     "recommendations to the Office for Students on new dental school places.",
     "Supported R modelling to predict complex birth deliveries for maternity service planning, and collaborated "
     "with Data Engineering and Product teams using Jira/Agile.",
