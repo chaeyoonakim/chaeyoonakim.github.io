@@ -144,13 +144,13 @@ entry("Engineer – Samsung Electronics, Foundry Business (Gyeonggi-do, South Ko
 sec("PROJECTS")
 story.append(Paragraph("AI &amp; Machine Learning engineering:", sub))
 for lbl, txt in [
-    (link("Endo Loop:", "https://engine-ai-hackathon-frontend.vercel.app/"), "Co-built a non-diagnostic, at-home pattern journal for endometriosis and chronic pelvic pain, "
+    (link("Endo Loop:", "https://github.com/chaeyoonakim/endo-loop"), "Co-built a non-diagnostic, at-home pattern journal for endometriosis and chronic pelvic pain, "
      "combining voice or manual symptom logs with wearable signals in a deterministic, safety-guarded pattern "
      "engine; placed 5th out of 75 entries at the eMed and OpenAI Reimagine Health hackathon (Jul 2026)."),
-    (link("NoteGuard:", "https://huggingface.co/spaces/chaeyoona/noteguard-agent"), "Built a trust layer for clinical AI: a LangGraph agent that de-identifies NHS "
+    (link("NoteGuard:", "https://github.com/chaeyoonakim/noteguard-agent"), "Built a trust layer for clinical AI: a LangGraph agent that de-identifies NHS "
      "clinical free-text before any model sees it, so an LLM can safely draft discharge summaries with a measured "
      "residual-PII trust score; built at the {Tech: Europe} London AI Hackathon (Jun 2026)."),
-    (link("NHS Policy Navigator:", "https://nhs-policy-navigator.vercel.app/"), "Built an adaptive Retrieval-Augmented Generation pipeline over the 10YHP "
+    (link("NHS Policy Navigator:", "https://github.com/chaeyoonakim/nhs-policy-navigator"), "Built an adaptive Retrieval-Augmented Generation pipeline over the 10YHP "
      "at the MongoDB Agentic Evolution Hackathon (May 2026); moved it to an NHS tenant on a free-tier "
      "design and presented the MVP to around 30 NHSE data, engineering and product colleagues (Jul 2026)."),
     (link("NHS Career Coach:", "https://github.com/nhsengland/hack-for-health-nov-2024-team-4"), "Led a team of five at the NHSE, Microsoft and Kainos Hack for Health (Nov 2024), "
