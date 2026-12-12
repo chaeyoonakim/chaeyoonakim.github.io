@@ -222,8 +222,8 @@ for lbl, txt in [
      "hackathon with partners including Microsoft, SurrealDB, loveholidays and Fetch.ai; collaborated with AI "
      "builder communities in the Americas and across Europe."),
     ("Conference and community organiser:", "volunteered at PyCon UK 2025, PyData London 2026 and other UK technology "
-     f"conferences, planned or helped run meetups of 50 to 600+ attendees, and organised a {link('UK–Korea Global Health Forum', 'https://uk-korea-global-health-forum.lovable.app/')} conference with LSHTM "
-     "researchers."),
+     f"conferences, planned or helped run meetups of 50 to 600+ attendees, and organised a {link('UK–Korea Global Health Forum', 'https://uk-korea-global-health-forum.lovable.app/')} conference with "
+     f"researchers at the {link('London School of Hygiene &amp; Tropical Medicine', 'https://www.lshtm.ac.uk/')}."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 
