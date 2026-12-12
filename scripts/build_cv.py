@@ -120,8 +120,7 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "coding best practices across the modelling team.",
 ])
 entry("Junior Data Scientist – Health Education England (London, UK)", "Jun 2022 – Mar 2024", [
-    f"From Nov 2023, refreshed the model underpinning the {link('NHS Long Term Workforce Plan', 'https://www.england.nhs.uk/publication/nhs-long-term-workforce-plan/')} (LTWP); moved to "
-    "NHSE in continuous employment through the Apr 2024 Health Education England (HEE)–NHSE merger.",
+    f"From Nov 2023, refreshed the model underpinning the {link('NHS Long Term Workforce Plan', 'https://www.england.nhs.uk/publication/nhs-long-term-workforce-plan/')} (LTWP).",
     "Maintained a pythonised geo-spatial analysis and produced Tableau dashboards analysing clinical placement "
     "capacity, workforce supply trends and geographic demand across 65 medical specialties for the HEE Board’s "
     "tariff-funding review, advising medical Deans on the distribution of specialty training posts and informing NHSE’s "
