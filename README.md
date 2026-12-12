@@ -35,7 +35,7 @@ Gemfile                  # github-pages gem, for local preview
 
 | Route | Source | Content |
 |-------|--------|---------|
-| `/` | `index.html` | Hero with links, Summary (`#main`), statement (`#statement`) |
+| `/` | `index.html` | Hero with links (`#home`), Summary (`#summary`), statement (`#statement`) |
 | `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects" |
 | `/cv` | `cv/index.html` | Experience, projects, education, certifications, community |
 | `/writing` | `writing.html` | All writing, in two groups |
@@ -47,7 +47,7 @@ Gemfile                  # github-pages gem, for local preview
 | To change | Edit |
 |-----------|------|
 | Name, tagline, hero buttons, skill tags | `index.html` (top section) |
-| Summary heading, text, community roles, key facts | `index.html` (`#main`) |
+| Summary heading, text, community roles, key facts | `index.html` (`#summary`) |
 | Personal statement | `_about/personal-statement.md`, and the "As of" date in `index.html` |
 | Navigation, footer, styling | `_layouts/default.html` |
 | Projects | `_projects/` (cards), `projects/index.html` (page and column titles) |
