@@ -25,6 +25,7 @@ jobs:
       - name: Check statement and CV page
         run: |
           grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML on the homepage"; exit 1; }
+          test -f _site/home/index.html || { echo "/home page missing"; exit 1; }
           test -f _site/cv/index.html || { echo "/cv page missing"; exit 1; }
           test -f _site/projects/index.html || { echo "/projects page missing"; exit 1; }
           grep -q 'project-card' _site/projects/index.html || { echo "No project cards on /projects"; exit 1; }
