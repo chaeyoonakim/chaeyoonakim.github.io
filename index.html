@@ -12,7 +12,7 @@ title: Home
     <a href="https://www.linkedin.com/in/chaeyoonakim" class="btn btn-primary" target="_blank">LinkedIn ↗</a>
     <a href="mailto:chaeyoonakim@gmail.com" class="btn btn-outline">Email ✉</a>
     <a href="/cv" class="btn btn-outline">View CV ↗</a>
-    <a href="#projects" class="btn btn-outline">Projects ↓</a>
+    <a href="#projects" class="btn btn-outline">Projects ↗</a>
     <a href="/writing" class="btn btn-outline">Writing ↗</a>
   </div>
   <p class="meta-label" style="margin-top:2rem;">Top skills</p>
@@ -28,8 +28,7 @@ title: Home
 </section>
 
 <section class="section" id="about">
-  <p class="section-label">01 — About</p>
-  {% assign statement = site.about | first %}
+  <p class="section-label">01 — Summary</p>
   <div class="about-column">
     <h2 class="section-heading">Building Trustworthy Systems in Data Science and Responsible AI (AI&nbsp;Ethics)</h2>
     <p class="body-text" style="margin-top:2rem;">
@@ -52,17 +51,19 @@ title: Home
         <p class="meta-value">BSc Electronic Engineering &middot; MSc Data Science</p>
       </div>
     </div>
-    <details class="statement-toggle">
-      <summary class="btn btn-outline">Read my {{ statement.title | downcase }}</summary>
-      <article class="statement">
-        {{ statement.content | markdownify }}
-      </article>
-    </details>
   </div>
 </section>
 
+<section class="section" id="statement">
+  <p class="section-label">02 — As of December 2026</p>
+  {% assign statement = site.about | first %}
+  <article class="statement">
+    {{ statement.content | markdownify }}
+  </article>
+</section>
+
 <section class="section" id="projects">
-  <p class="section-label">02 — Projects</p>
+  <p class="section-label">03 — Projects</p>
   <h2 class="section-heading">Selected work.</h2>
   <div class="projects-columns">
     <div class="projects-col">
