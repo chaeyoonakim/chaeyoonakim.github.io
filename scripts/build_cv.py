@@ -153,7 +153,7 @@ for lbl, txt in [
     (link("NHS Policy Navigator:", "https://nhs-policy-navigator.vercel.app/"), "Built an adaptive Retrieval-Augmented Generation pipeline over the 10YHP "
      "at the MongoDB Agentic Evolution Hackathon (May 2026); moved it to an NHS tenant on a free-tier "
      "design and presented the MVP to around 30 NHSE data, engineering and product colleagues (Jul 2026)."),
-    ("NHS Career Coach:", "Led a team of five at the NHSE, Microsoft and Kainos Hack for Health (Nov 2024), "
+    (link("NHS Career Coach:", "https://github.com/nhsengland/hack-for-health-nov-2024-team-4"), "Led a team of five at the NHSE, Microsoft and Kainos Hack for Health (Nov 2024), "
      "designing the prompt flow and Azure AI Foundry back end for a multilingual RAG chatbot over HEE careers "
      "content, with Azure Content Safety screening; placed 2nd out of 10 teams."),
     ("Other hackathons:", "a machine-learning solution for missed NHS appointments (No. 10 Downing Street data "
