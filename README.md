@@ -22,7 +22,7 @@ index.html       # homepage — hero · about (personal statement) · projects
 writing.html     # writing index at /writing
 cv/
   index.html     # live CV page at /cv
-  build_cv.py    # regenerates assets/Chaeyoon_Kim_CV.pdf (excluded from the site)
+  build_cv.py    # regenerates cv/Chaeyoon_Kim_CV.pdf (excluded from the site)
 _config.yml      # site metadata (title, url, plugins, collections)
 Gemfile          # Jekyll 4.3 + jekyll-feed, used by CI
 ```
@@ -126,9 +126,8 @@ order: 6                     # controls display order (lower = first)
 ## Updating the CV
 
 The CV lives in two places: `cv/index.html` (the `/cv` page) and the downloadable
-`assets/Chaeyoon_Kim_CV.pdf`. Edit the text in both `cv/index.html` and
-`cv/build_cv.py`, then regenerate the PDF. The PDF stays under `assets/` so
-its public URL does not change:
+`cv/Chaeyoon_Kim_CV.pdf`. Edit the text in both `cv/index.html` and
+`cv/build_cv.py`, then regenerate the PDF:
 
 ```bash
 pip install reportlab

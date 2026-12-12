@@ -1,10 +1,10 @@
-"""Build the downloadable CV PDF (assets/Chaeyoon_Kim_CV.pdf).
+"""Build the downloadable CV PDF (cv/Chaeyoon_Kim_CV.pdf).
 
 The content mirrors cv/index.html (the /cv page), so update both when the CV changes.
 
 Usage (from the repository root):
     pip install reportlab
-    python cv/build_cv.py              # writes assets/Chaeyoon_Kim_CV.pdf
+    python cv/build_cv.py              # writes cv/Chaeyoon_Kim_CV.pdf
     python cv/build_cv.py out.pdf      # writes to another path
 """
 import sys
@@ -227,7 +227,7 @@ for lbl, txt in [
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 
-out = sys.argv[1] if len(sys.argv) > 1 else "assets/Chaeyoon_Kim_CV.pdf"
+out = sys.argv[1] if len(sys.argv) > 1 else "cv/Chaeyoon_Kim_CV.pdf"
 doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=M - 6, rightMargin=M - 6,
                         topMargin=M * 0.75 - 6, bottomMargin=M * 0.75 - 6,
                         title="Chaeyoon Kim - CV", author="Chaeyoon Kim")
