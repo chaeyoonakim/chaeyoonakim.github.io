@@ -1,11 +1,11 @@
-"""Build the downloadable CV PDF (assets/Chaeyoon_Kim_CV.pdf).
+"""Build the downloadable CV PDF (cv/Chaeyoon_Kim_CV.pdf).
 
-The content mirrors cv.html, so update both when the CV changes.
+The content mirrors cv/index.html (the /cv page), so update both when the CV changes.
 
 Usage (from the repository root):
     pip install reportlab
-    python scripts/build_cv.py              # writes assets/Chaeyoon_Kim_CV.pdf
-    python scripts/build_cv.py out.pdf      # writes to another path
+    python cv/build_cv.py              # writes cv/Chaeyoon_Kim_CV.pdf
+    python cv/build_cv.py out.pdf      # writes to another path
 """
 import sys
 from reportlab.lib.pagesizes import A4
@@ -95,7 +95,7 @@ entry("Data Scientist – NHS England (London, UK)", "Apr 2024 – Present", [
     "model in Python and Excel, with Tableau outputs that prioritised under-doctored deaneries during the 2024 "
     f"{link('British Medical Association (BMA)', 'https://www.bma.org.uk/about-us/about-the-bma/how-we-work/bma-governance')} resident doctors’ industrial action negotiations, and "
     f"again in 2026 after the {link('Government’s June 2026 offer', 'https://www.gov.uk/government/publications/government-offer-to-resident-doctors-june-2026/offer-to-bma-uk-resident-doctors-committee-june-2026-accessible-version')}.",
-    "Lead Developer for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
+    "Data Scientist and Community Pharmacy modelling workstream lead for the 10-Year Workforce Plan (10YWP) modelling under NHS England (NHSE) Business Critical "
     "Model (BCM) governance: validating the model’s key assumptions in Python and PySpark, incorporating the UK "
     f"Government’s {link('10-Year Health Plan', 'https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future')} (10YHP, Jul 2025) into workforce modelling, working with Department of Health "
     f"and Social Care (DHSC) and NHSE policy leads on the response to {link('National Audit Office (NAO) Recommendations', 'https://www.nao.org.uk/reports/nhs-englands-modelling-for-the-long-term-workforce-plan/')} "
@@ -227,7 +227,7 @@ for lbl, txt in [
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 
-out = sys.argv[1] if len(sys.argv) > 1 else "assets/Chaeyoon_Kim_CV.pdf"
+out = sys.argv[1] if len(sys.argv) > 1 else "cv/Chaeyoon_Kim_CV.pdf"
 doc = SimpleDocTemplate(out, pagesize=A4, leftMargin=M - 6, rightMargin=M - 6,
                         topMargin=M * 0.75 - 6, bottomMargin=M * 0.75 - 6,
                         title="Chaeyoon Kim - CV", author="Chaeyoon Kim")

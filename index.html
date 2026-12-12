@@ -11,6 +11,9 @@ title: Home
   <div class="btn-group">
     <a href="https://www.linkedin.com/in/chaeyoonakim" class="btn btn-primary" target="_blank">LinkedIn ↗</a>
     <a href="mailto:chaeyoonakim@gmail.com" class="btn btn-outline">Email ✉</a>
+    <a href="/cv" class="btn btn-outline">View CV ↗</a>
+    <a href="#projects" class="btn btn-outline">Projects ↗</a>
+    <a href="/writing" class="btn btn-outline">Writing ↗</a>
   </div>
   <p class="meta-label" style="margin-top:2rem;">Top skills</p>
   <div class="cv-tags" style="margin-top:0.5rem;">
@@ -25,38 +28,42 @@ title: Home
 </section>
 
 <section class="section" id="about">
-  <p class="section-label">01 — About</p>
-  <div class="two-col">
-    <h2 class="section-heading">Working at the edge of data and AI.</h2>
-    <div>
-      <p class="body-text">
-        I'm a Data Scientist and Certified AI Ethicist with a passion for AI engineering.
-        After 6.5 years in semiconductor engineering at Samsung Electronics, I've spent about five years in data science across the UK National Health Service (NHS).
-      </p>
-      <p class="body-text" style="margin-top:1rem;">
-        Past community roles: LangChain Global Ambassador (2025&ndash;26) &middot; <a href="https://uk-korea-global-health-forum.lovable.app/">UK&ndash;Korea Global Health Forum</a> working group &middot; Professional Mentor at City St George's and the University of Greenwich &middot; PyCon UK volunteer.
-      </p>
-      <div class="meta-grid">
-        <div>
-          <p class="meta-label">Based in</p>
-          <p class="meta-value">London, UK</p>
-        </div>
-        <div>
-          <p class="meta-label">Role</p>
-          <p class="meta-value">Data Scientist</p>
-        </div>
-        <div>
-          <p class="meta-label">Background</p>
-          <p class="meta-value">BSc Electronic Engineering &middot; MSc Data Science</p>
-        </div>
+  <p class="section-label">01 — Summary</p>
+  <div class="about-column">
+    <h2 class="section-heading">Building Trustworthy Systems in Data Science and Responsible AI (AI&nbsp;Ethics)</h2>
+    <p class="body-text" style="margin-top:2rem;">
+      Chaeyoon Kim has worked in NHS workforce modelling since June 2022, contributed to refreshing the NHS Long Term Workforce Plan model since November 2023, and led the Community Pharmacy model&rsquo;s migration from Excel into the Core Python Model, formally approved in December 2024. Her later work combines reproducible workforce modelling, responsible AI practice, mentoring, and open knowledge-sharing.
+    </p>
+    <p class="body-text" style="margin-top:1rem;">
+      Past community roles: LangChain Global Ambassador (2025&ndash;26) &middot; <a href="https://uk-korea-global-health-forum.lovable.app/">UK&ndash;Korea Global Health Forum</a> working group &middot; Professional Mentor at City St George's and the University of Greenwich.
+    </p>
+    <div class="meta-grid">
+      <div>
+        <p class="meta-label">Based in</p>
+        <p class="meta-value">London, UK</p>
       </div>
-      <a href="/cv" class="btn btn-outline" style="margin-top:2rem; align-self:flex-start;">View full CV ↗</a>
+      <div>
+        <p class="meta-label">Role</p>
+        <p class="meta-value">Data Scientist and Certified AI Ethicist</p>
+      </div>
+      <div>
+        <p class="meta-label">Background</p>
+        <p class="meta-value">BSc Electronic Engineering &middot; MSc Data Science</p>
+      </div>
     </div>
   </div>
 </section>
 
+<section class="section" id="statement">
+  <p class="section-label">02 — As of December 2026</p>
+  {% assign statement = site.about | first %}
+  <article class="statement">
+    {{ statement.content | markdownify }}
+  </article>
+</section>
+
 <section class="section" id="projects">
-  <p class="section-label">02 — Projects</p>
+  <p class="section-label">03 — Projects</p>
   <h2 class="section-heading">Selected work.</h2>
   <div class="projects-columns">
     <div class="projects-col">

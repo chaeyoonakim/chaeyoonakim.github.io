@@ -12,12 +12,17 @@ _layouts/
   post.html      # writing page: renders full content or redirects to an external URL
 _posts/          # all writing entries (Markdown) — both on-site posts and redirect stubs
 _projects/       # project cards (Markdown front matter only, output: false)
+_about/
+  personal-statement.md  # statement shown in the homepage's 02 section (output: false)
+_includes/
+  project-card.html      # shared card partial (Jekyll requires _includes at the root)
 assets/
   img/           # static images (e.g. project poster thumbnails)
-index.html       # homepage — hero · about · projects · writing
-cv.html          # standalone CV page at /cv
-scripts/
-  build_cv.py    # regenerates assets/Chaeyoon_Kim_CV.pdf (not published)
+index.html       # homepage — hero · summary · statement · projects
+writing.html     # writing index at /writing
+cv/
+  index.html     # live CV page at /cv
+  build_cv.py    # regenerates cv/Chaeyoon_Kim_CV.pdf (excluded from the site)
 _config.yml      # site metadata (title, url, plugins, collections)
 Gemfile          # Jekyll 4.3 + jekyll-feed, used by CI
 ```
@@ -26,8 +31,9 @@ Gemfile          # Jekyll 4.3 + jekyll-feed, used by CI
 
 | Route | File | Description |
 |-------|------|-------------|
-| `/` | `index.html` | Hero, About (with CV link), Projects, Writing |
-| `/cv` | `cv.html` | Full CV — experience, education, community |
+| `/` | `index.html` | Hero, Summary, Statement (from `_about/`), Projects |
+| `/cv` | `cv/index.html` | Full CV — experience, education, community |
+| `/writing` | `writing.html` | All writing entries |
 | `/:year/:month/:day/:title/` | `_posts/*.md` | Individual writing entries |
 
 ## Writing
@@ -119,13 +125,13 @@ order: 6                     # controls display order (lower = first)
 
 ## Updating the CV
 
-The CV lives in two places: `cv.html` (the `/cv` page) and the downloadable
-`assets/Chaeyoon_Kim_CV.pdf`. Edit the text in both `cv.html` and
-`scripts/build_cv.py`, then regenerate the PDF:
+The CV lives in two places: `cv/index.html` (the `/cv` page) and the downloadable
+`cv/Chaeyoon_Kim_CV.pdf`. Edit the text in both `cv/index.html` and
+`cv/build_cv.py`, then regenerate the PDF:
 
 ```bash
 pip install reportlab
-python scripts/build_cv.py
+python cv/build_cv.py
 ```
 
 ## License

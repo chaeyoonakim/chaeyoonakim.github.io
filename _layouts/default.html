@@ -150,6 +150,31 @@
       color: var(--text);
     }
 
+    /* ABOUT — single column; statement text in _about/personal-statement.md */
+    .about-column { max-width: 720px; }
+    .about-column .body-text { max-width: none; }
+    .statement { max-width: 720px; }
+    .statement p {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .statement p + p { margin-top: 1rem; }
+    .statement > p:first-of-type {
+      font-size: 1.2rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+    .statement h3 {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
     /* CV PAGE */
     .cv-page {
       padding: 4rem 0;
