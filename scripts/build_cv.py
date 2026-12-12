@@ -217,7 +217,7 @@ for lbl, txt in [
     ("School outreach, Inspiring the Future (Oct 2023 – Jul 2026):", "11 career activities, 35 volunteering hours "
      "and 2,525 students reached across London schools, including a hands-on AI-safety demo of NoteGuard."),
     ("LangChain Ambassador (2025 – 2026):", "one of the programme’s earliest ambassadors in Europe; founded and led "
-     "the “LangChain in London” community (May 2025 – Mar 2026), hosting technical meetups and a community AI "
+     f"the “{link('LangChain in London', 'https://luma.com/langchain-in-london')}” community (May 2025 – Mar 2026), hosting technical meetups and a community AI "
      "hackathon with partners including Microsoft, SurrealDB, loveholidays and Fetch.ai; collaborated with AI "
      "builder communities in the Americas and across Europe."),
     ("Conference and community organiser:", "volunteered at PyCon UK 2025, PyData London 2026 and other UK technology "
