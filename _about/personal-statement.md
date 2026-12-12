@@ -1,7 +1,6 @@
 ---
 title: Personal statement
-heading: Working at the edge of data and AI.
-# Rendered into the #about section of index.html. Write plain Markdown;
+# Shown (collapsed) in the #about section of index.html. Write plain Markdown;
 # "###" headings become the small accent labels between paragraphs.
 ---
 After 6.5 years as a semiconductor hardware engineer, I transitioned into data science and artificial intelligence to build technology that serves the public good. I completed my postgraduate studies in the UK, earning an MSc in Data Science with Distinction from City, University of London. I currently live in London and intend to build my long-term career here.

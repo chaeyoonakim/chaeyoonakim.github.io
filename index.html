@@ -8,9 +8,6 @@ title: Home
   <p class="body-text" style="margin-top:1.5rem;">
     Data Scientist at NHS England &middot; Certified AI Ethicist &middot; London
   </p>
-  <p class="body-text hero-summary">
-    Chaeyoon Kim has worked in NHS workforce modelling since June 2022, contributed to refreshing the NHS Long Term Workforce Plan model since November 2023, and led the Community Pharmacy model&rsquo;s migration from Excel into the Core Python Model, formally approved in December 2024. Her later work combines reproducible workforce modelling, responsible AI practice, mentoring, and open knowledge-sharing.
-  </p>
   <div class="btn-group">
     <a href="https://www.linkedin.com/in/chaeyoonakim" class="btn btn-primary" target="_blank">LinkedIn ↗</a>
     <a href="mailto:chaeyoonakim@gmail.com" class="btn btn-outline">Email ✉</a>
@@ -29,10 +26,16 @@ title: Home
 
 <section class="section" id="about">
   <p class="section-label">01 — About</p>
-  {% assign statement = site.about | first %}
-  <div class="about-layout">
-    <aside class="about-aside">
-      <h2 class="section-heading">{{ statement.heading }}</h2>
+  <div class="two-col">
+    <h2 class="section-heading">Working at the edge of data and AI.</h2>
+    <div>
+      <p class="body-text">
+        I'm a Data Scientist and Certified AI Ethicist with a passion for AI engineering.
+        After 6.5 years in semiconductor engineering at Samsung Electronics, I've spent about five years in data science across the UK National Health Service (NHS).
+      </p>
+      <p class="body-text" style="margin-top:1rem;">
+        Past community roles: LangChain Global Ambassador (2025&ndash;26) &middot; <a href="https://uk-korea-global-health-forum.lovable.app/">UK&ndash;Korea Global Health Forum</a> working group &middot; Professional Mentor at City St George's and the University of Greenwich &middot; PyCon UK volunteer.
+      </p>
       <div class="meta-grid">
         <div>
           <p class="meta-label">Based in</p>
@@ -40,26 +43,33 @@ title: Home
         </div>
         <div>
           <p class="meta-label">Role</p>
-          <p class="meta-value">Data Scientist, NHS England</p>
+          <p class="meta-value">Data Scientist</p>
         </div>
         <div>
           <p class="meta-label">Background</p>
           <p class="meta-value">BSc Electronic Engineering &middot; MSc Data Science</p>
         </div>
-        <div>
-          <p class="meta-label">Community</p>
-          <p class="meta-value about-community">LangChain Global Ambassador (2025&ndash;26) &middot; <a href="https://uk-korea-global-health-forum.lovable.app/">UK&ndash;Korea Global Health Forum</a> &middot; Professional Mentor at City St George's and Greenwich &middot; PyCon UK volunteer</p>
-        </div>
       </div>
       <div class="btn-group">
-        <a href="/cv" class="btn btn-outline">View full CV ↗</a>
+        <a href="/cv" class="btn btn-outline">View CV ↗</a>
         <a href="#projects" class="btn btn-outline">Projects ↓</a>
+        <a href="/writing" class="btn btn-outline">Writing ↗</a>
       </div>
-    </aside>
-    <article class="statement">
-      <p class="meta-label statement-label">{{ statement.title }}</p>
-      {{ statement.content | markdownify }}
-    </article>
+    </div>
+  </div>
+
+  {% assign statement = site.about | first %}
+  <div class="about-summary">
+    <p class="meta-label">Summary</p>
+    <p class="body-text">
+      Chaeyoon Kim has worked in NHS workforce modelling since June 2022, contributed to refreshing the NHS Long Term Workforce Plan model since November 2023, and led the Community Pharmacy model&rsquo;s migration from Excel into the Core Python Model, formally approved in December 2024. Her later work combines reproducible workforce modelling, responsible AI practice, mentoring, and open knowledge-sharing.
+    </p>
+    <details class="statement-toggle">
+      <summary class="btn btn-outline">Read my {{ statement.title | downcase }}</summary>
+      <article class="statement">
+        {{ statement.content | markdownify }}
+      </article>
+    </details>
   </div>
 </section>
 

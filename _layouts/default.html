@@ -150,22 +150,20 @@
       color: var(--text);
     }
 
-    .hero-summary { margin-top: 1rem; max-width: 640px; }
-
-    /* ABOUT — personal statement (content in _about/personal-statement.md) */
-    .about-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
-      gap: 4rem;
-      align-items: start;
+    /* ABOUT — summary and collapsible statement (text in _about/personal-statement.md) */
+    .about-summary {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
     }
-    .about-aside { position: sticky; top: 6rem; }
-    .about-aside .meta-grid { grid-template-columns: 1fr 1fr; }
-    .about-aside .meta-grid > div:last-child { grid-column: 1 / -1; }
-    .about-community { font-weight: 500; line-height: 1.6; }
-    .about-community a { color: inherit; text-decoration-color: var(--accent); }
+    .about-summary .body-text { max-width: 720px; margin-top: 0.5rem; }
+    .statement-toggle { margin-top: 1.5rem; }
+    .statement-toggle > summary { display: inline-block; list-style: none; cursor: pointer; }
+    .statement-toggle > summary::-webkit-details-marker { display: none; }
+    .statement-toggle > summary::after { content: " ↓"; }
+    .statement-toggle[open] > summary::after { content: " ↑"; }
+    .statement-toggle .statement { margin-top: 2rem; }
     .statement { max-width: 660px; }
-    .statement-label { margin-bottom: 1rem; }
     .statement p {
       font-size: 1rem;
       color: var(--muted);
@@ -187,11 +185,6 @@
       padding-top: 1.5rem;
       border-top: 1px solid var(--border);
     }
-    @media (max-width: 900px) {
-      .about-layout { grid-template-columns: 1fr; gap: 2.5rem; }
-      .about-aside { position: static; }
-    }
-
     /* CV PAGE */
     .cv-page {
       padding: 4rem 0;
