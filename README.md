@@ -9,7 +9,9 @@ Live at **https://chaeyoonakim.github.io**
 ## Structure
 
 ```
-index.html               # homepage: hero, 01 Summary, 02 statement
+index.html               # landing page at /
+home/
+  index.html             # the same landing page at /home
 writing.html             # writing index at /writing
 cv/
   index.html             # CV page at /cv
@@ -20,6 +22,7 @@ _about/
 _projects/               # one Markdown file per project card (front matter only)
 _posts/                  # writing: on-site posts and redirect stubs
 _includes/
+  home.html              # landing page content: hero, 01 Summary, 02 statement
   project-card.html      # project card partial (Jekyll requires _includes at the root)
 _layouts/
   default.html           # page shell: all CSS, navigation, footer
@@ -35,7 +38,7 @@ Gemfile                  # github-pages gem, for local preview
 
 | Route | Source | Content |
 |-------|--------|---------|
-| `/` | `index.html` | Hero with links (`#home`), Summary (`#summary`), statement (`#statement`) |
+| `/home` and `/` | `_includes/home.html` | Hero with links, Summary (`#summary`), statement (`#statement`) |
 | `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects" |
 | `/cv` | `cv/index.html` | Experience, projects, education, certifications, community |
 | `/writing` | `writing.html` | All writing, in two groups |
@@ -46,9 +49,9 @@ Gemfile                  # github-pages gem, for local preview
 
 | To change | Edit |
 |-----------|------|
-| Name, tagline, hero buttons, skill tags | `index.html` (top section) |
-| Summary heading, text, community roles, key facts | `index.html` (`#summary`) |
-| Personal statement | `_about/personal-statement.md`, and the "As of" date in `index.html` |
+| Name, tagline, hero buttons, skill tags | `_includes/home.html` (top section) |
+| Summary heading, text, community roles, key facts | `_includes/home.html` (`#summary`) |
+| Personal statement | `_about/personal-statement.md`, and the "As of" date in `_includes/home.html` |
 | Navigation, footer, styling | `_layouts/default.html` |
 | Projects | `_projects/` (cards), `projects/index.html` (page and column titles) |
 | Writing | `_posts/` |
@@ -142,7 +145,7 @@ bundle exec jekyll serve
 **CI** runs on pull requests to `main` and on pushes to `main`. It builds the site with
 `actions/jekyll-build-pages`, the same builder GitHub Pages uses, and checks that:
 
-- the homepage exists and the statement is rendered
+- the landing page exists at `/` and `/home`, and the statement is rendered
 - `/cv` and `/projects` exist, and `/projects` lists the cards
 - the PDF CV and its script have not been committed
 - every project `thumb` resolves

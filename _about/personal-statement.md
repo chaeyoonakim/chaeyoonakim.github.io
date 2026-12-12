@@ -1,6 +1,6 @@
 ---
 title: Personal statement
-# Shown in the #statement section of index.html. Update the "As of" date there
+# Shown in the #statement section of _includes/home.html. Update the "As of" date there
 # when this text changes. Write plain Markdown;
 # "###" headings become the small accent labels between paragraphs.
 ---
