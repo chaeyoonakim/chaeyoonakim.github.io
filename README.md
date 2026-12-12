@@ -9,10 +9,12 @@ Live at **https://chaeyoonakim.github.io**
 ## Structure
 
 ```
-index.html               # homepage: hero, 01 Summary, 02 statement, 03 Projects
+index.html               # homepage: hero, 01 Summary, 02 statement
 writing.html             # writing index at /writing
 cv/
   index.html             # CV page at /cv
+projects/
+  index.html             # project cards at /projects
 _about/
   personal-statement.md  # text of the homepage's 02 section
 _projects/               # one Markdown file per project card (front matter only)
@@ -33,7 +35,8 @@ Gemfile                  # github-pages gem, for local preview
 
 | Route | Source | Content |
 |-------|--------|---------|
-| `/` | `index.html` | Hero with links, Summary (`#about`), statement (`#statement`), Projects (`#projects`) |
+| `/` | `index.html` | Hero with links (`#home`), Summary (`#summary`), statement (`#statement`) |
+| `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects" |
 | `/cv` | `cv/index.html` | Experience, projects, education, certifications, community |
 | `/writing` | `writing.html` | All writing, in two groups |
 | `/:year/:month/:day/:title/` | `_posts/*.md` | One writing entry |
@@ -44,10 +47,10 @@ Gemfile                  # github-pages gem, for local preview
 | To change | Edit |
 |-----------|------|
 | Name, tagline, hero buttons, skill tags | `index.html` (top section) |
-| Summary heading, text, community roles, key facts | `index.html` (`#about`) |
+| Summary heading, text, community roles, key facts | `index.html` (`#summary`) |
 | Personal statement | `_about/personal-statement.md`, and the "As of" date in `index.html` |
 | Navigation, footer, styling | `_layouts/default.html` |
-| Projects | `_projects/` |
+| Projects | `_projects/` (cards), `projects/index.html` (page and column titles) |
 | Writing | `_posts/` |
 | CV | `cv/index.html` |
 
@@ -55,7 +58,7 @@ In the statement, `###` headings become the small accent labels between paragrap
 
 ## Projects
 
-Add a file to `_projects/`. No change to `index.html` is needed.
+Add a file to `_projects/`. It appears on `/projects` with no other change.
 
 ```yaml
 ---
@@ -140,7 +143,7 @@ bundle exec jekyll serve
 `actions/jekyll-build-pages`, the same builder GitHub Pages uses, and checks that:
 
 - the homepage exists and the statement is rendered
-- `/cv` exists
+- `/cv` and `/projects` exist, and `/projects` lists the cards
 - the PDF CV and its script have not been committed
 - every project `thumb` resolves
 

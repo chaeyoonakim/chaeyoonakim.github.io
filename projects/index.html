@@ -1,0 +1,29 @@
+---
+layout: default
+title: Projects
+---
+<div class="writing-page">
+  <p class="section-label" style="margin-bottom:2rem;"><a href="/" style="color:inherit;text-decoration:none;">← Home</a></p>
+  <h1 class="cv-page-title">Selected<br>work.</h1>
+
+  <div class="projects-columns">
+    <div class="projects-col">
+      <p class="writing-sub-label projects-col-label">NLP, Text &amp; QA</p>
+      {% assign left_projects = site.projects | where: "group", "left" | sort: "order" %}
+      {% for project in left_projects %}{% include project-card.html project=project %}{% endfor %}
+    </div>
+    <div class="projects-col">
+      <p class="writing-sub-label projects-col-label">AI Engineering &amp; ML</p>
+      {% assign right_projects = site.projects | where: "group", "right" | sort: "order" %}
+      {% for project in right_projects %}{% include project-card.html project=project %}{% endfor %}
+    </div>
+  </div>
+
+  {% assign more_projects = site.projects | where: "group", "more" | sort: "order" %}
+  {% if more_projects.size > 0 %}
+  <p class="writing-sub-label">More projects</p>
+  <div class="projects-grid">
+    {% for project in more_projects %}{% include project-card.html project=project compact=true %}{% endfor %}
+  </div>
+  {% endif %}
+</div>
