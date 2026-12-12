@@ -13,12 +13,12 @@ _layouts/
 _posts/          # all writing entries (Markdown) — both on-site posts and redirect stubs
 _projects/       # project cards (Markdown front matter only, output: false)
 _about/
-  personal-statement.md  # About section text on the homepage (output: false)
+  personal-statement.md  # statement shown in the homepage's 02 section (output: false)
 _includes/
   project-card.html      # shared card partial (Jekyll requires _includes at the root)
 assets/
   img/           # static images (e.g. project poster thumbnails)
-index.html       # homepage — hero · about (personal statement) · projects
+index.html       # homepage — hero · summary · statement · projects
 writing.html     # writing index at /writing
 cv/
   index.html     # live CV page at /cv
@@ -31,7 +31,7 @@ Gemfile          # Jekyll 4.3 + jekyll-feed, used by CI
 
 | Route | File | Description |
 |-------|------|-------------|
-| `/` | `index.html` | Hero, About (personal statement from `_about/`), Projects |
+| `/` | `index.html` | Hero, Summary, Statement (from `_about/`), Projects |
 | `/cv` | `cv/index.html` | Full CV — experience, education, community |
 | `/writing` | `writing.html` | All writing entries |
 | `/:year/:month/:day/:title/` | `_posts/*.md` | Individual writing entries |
