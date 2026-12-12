@@ -157,7 +157,7 @@ for lbl, txt in [
     (link("NHS Career Coach:", "https://github.com/nhsengland/hack-for-health-nov-2024-team-4"), f"Led a team of five at the {link('NHSE, Microsoft and Kainos Hack for Health', 'https://get.kainos.com/nhs-england-hack-for-health.html')} (Nov 2024), "
      "designing the prompt flow and Azure AI Foundry back end for a multilingual RAG chatbot over HEE careers "
      "content, with Azure Content Safety screening; placed 2nd out of 10 teams."),
-    ("Other hackathons:", f"a machine-learning solution for missed NHS appointments at the "
+    ("Other hackathons:", f"a {link('machine-learning solution for missed NHS appointments', 'https://chaeyoonakim.github.io/2026/10/04/predicting-missed-appointments-case-studies/')} at the "
      f"{link('Rewire the State hackathon with No. 10 Data Science (10DS)', 'https://luma.com/m0mp4xwy')} (Sep 2025) and OPEL prediction on the NHS Federated Data Platform (Palantir and KPMG, Nov 2024)."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
