@@ -147,24 +147,24 @@ story.append(Paragraph("AI &amp; Machine Learning engineering:", sub))
 for lbl, txt in [
     (link("Endo Loop:", "https://github.com/chaeyoonakim/endo-loop"), "Co-built a non-diagnostic, at-home pattern journal for endometriosis and chronic pelvic pain, "
      "combining voice or manual symptom logs with wearable signals in a deterministic, safety-guarded pattern "
-     "engine; placed 5th out of 75 entries at the eMed and OpenAI Reimagine Health hackathon (Jul 2026)."),
+     f"engine; placed 5th out of 75 entries at the {link('eMed and OpenAI Reimagine Health hackathon', 'https://luma.com/aiengine-zado')} (Jul 2026)."),
     (link("NoteGuard:", "https://github.com/chaeyoonakim/noteguard-agent"), "Built a trust layer for clinical AI: a LangGraph agent that de-identifies NHS "
      "clinical free-text before any model sees it, so an LLM can safely draft discharge summaries with a measured "
-     "residual-PII trust score; built at the {Tech: Europe} London AI Hackathon (Jun 2026)."),
+     f"residual-PII trust score; built at the {link('{Tech: Europe} London AI Hackathon', 'https://luma.com/londonhack')} (Jun 2026)."),
     (link("NHS Policy Navigator:", "https://github.com/chaeyoonakim/nhs-policy-navigator"), "Built an adaptive Retrieval-Augmented Generation pipeline over the 10YHP "
-     "at the MongoDB Agentic Evolution Hackathon (May 2026); moved it to an NHS tenant on a free-tier "
+     f"at the {link('MongoDB Agentic Evolution Hackathon', 'https://cerebralvalley.ai/e/mongo-db-london-hackathon')} (May 2026); moved it to an NHS tenant on a free-tier "
      "design and presented the MVP to around 30 NHSE data, engineering and product colleagues (Jul 2026)."),
-    (link("NHS Career Coach:", "https://github.com/nhsengland/hack-for-health-nov-2024-team-4"), "Led a team of five at the NHSE, Microsoft and Kainos Hack for Health (Nov 2024), "
+    (link("NHS Career Coach:", "https://github.com/nhsengland/hack-for-health-nov-2024-team-4"), f"Led a team of five at the {link('NHSE, Microsoft and Kainos Hack for Health', 'https://get.kainos.com/nhs-england-hack-for-health.html')} (Nov 2024), "
      "designing the prompt flow and Azure AI Foundry back end for a multilingual RAG chatbot over HEE careers "
      "content, with Azure Content Safety screening; placed 2nd out of 10 teams."),
-    ("Other hackathons:", "a machine-learning solution for missed NHS appointments (No. 10 Downing Street data "
-     "science challenge, Sep 2025) and OPEL prediction on the NHS Federated Data Platform (Palantir and KPMG, Nov 2024)."),
+    ("Other hackathons:", f"a machine-learning solution for missed NHS appointments at the "
+     f"{link('Rewire the State hackathon with No. 10 Data Science (10DS)', 'https://luma.com/m0mp4xwy')} (Sep 2025) and OPEL prediction on the NHS Federated Data Platform (Palantir and KPMG, Nov 2024)."),
 ]:
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 story.append(Paragraph("Talks:", sub))
 for lbl, txt in [
-    ("Europe-Korea Conference on Science and Technology (EKC) 2026, Toulouse:", "peer-reviewed talk (Jul 2026) “From Guardrails to Governance: Teaching Reasoning About "
-     "AI-Assisted Code in Safety-critical Contexts”, on an AI Engineering mentoring programme built on open NHS data."),
+    ("Europe-Korea Conference on Science and Technology (EKC) 2026, Toulouse:", f"peer-reviewed talk in the "
+     f"{link('EI division programme', 'https://www.ekc2026.org/page/programme/stdivision/5')} (Jul 2026), “{link('From Guardrails to Governance: Teaching Reasoning About AI-Assisted Code in Safety-critical Contexts', 'https://www.linkedin.com/pulse/from-guardrails-governance-teaching-reasoning-ai-assisted-kim-kqwde/')}”, on an AI Engineering mentoring programme built on open NHS data."),
     ("NHS-R / NHS.pycom and HACA:", "“Enhancing Analytics: Move from Excel to Python” (Oct 2023); “Design a model "
      "for Community pharmacy workforce with open source data” (RPySOC, Nov 2025); oral presentation and LLM-agent "
      "poster on pharmacy open data at the Health and Care Analytics Conference (HACA) 2025."),
