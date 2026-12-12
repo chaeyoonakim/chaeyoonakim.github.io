@@ -150,13 +150,9 @@
       color: var(--text);
     }
 
-    /* ABOUT — summary and collapsible statement (text in _about/personal-statement.md) */
-    .about-summary {
-      margin-top: 3rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--border);
-    }
-    .about-summary .body-text { max-width: 720px; margin-top: 0.5rem; }
+    /* ABOUT — single column; statement text in _about/personal-statement.md */
+    .about-column { max-width: 720px; }
+    .about-column .body-text { max-width: none; }
     .statement-toggle { margin-top: 1.5rem; }
     .statement-toggle > summary { display: inline-block; list-style: none; cursor: pointer; }
     .statement-toggle > summary::-webkit-details-marker { display: none; }
