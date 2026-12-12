@@ -172,14 +172,14 @@ for lbl, txt in [
     story.append(Paragraph(b(lbl, txt), bullet, bulletText="-"))
 story.append(Paragraph("Research and publication:", sub))
 story.append(Paragraph(
-    "Developed R and Python conversion code for a textbook, "
-    f"&lt;{link('Foundations of Programming, Statistics, and Machine Learning for Business Analytics', 'https://www.sagepub.com/shop/buy-a-book/foundations-of-programming-statistics-and-machine-learning-for-business-analytics-1-280517')}&gt; (published in Apr 2023), then co-authored a translated edition in Korean "
-    "(published in Feb 2025).", bullet, bulletText="-"))
-story.append(Paragraph(
     "Kim, C. and Jiménez-Ruiz, E. (2022) "
     f"{link('CitySAT: a System for the Semantic Answer Type Prediction Task', 'https://ceur-ws.org/Vol-3119/paper8.pdf')}. "
     "CEUR Workshop Proceedings, Vol. 3119 (SMART 2021, ISWC Semantic Web Challenge), pp. 77–88. First author.",
     bullet, bulletText="-"))
+story.append(Paragraph(
+    "Developed R and Python conversion code for a textbook, "
+    f"&lt;{link('Foundations of Programming, Statistics, and Machine Learning for Business Analytics', 'https://www.sagepub.com/shop/buy-a-book/foundations-of-programming-statistics-and-machine-learning-for-business-analytics-1-280517')}&gt; (published in Apr 2023), then co-authored a translated edition in Korean "
+    "(published in Feb 2025).", bullet, bulletText="-"))
 
 sec("EDUCATION")
 entry("MSc Data Science (Distinction) – City St George’s, University of London (London, UK)",
