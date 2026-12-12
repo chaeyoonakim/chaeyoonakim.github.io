@@ -3,7 +3,8 @@ Renders one project card.
 Params:
   project  — the project document (required)
   compact  — when true, suppress the thumbnail (text-only card)
-The card opens `app_url` (a live app) when set, otherwise `github`. Cards with a
+The card opens `app_url` (a live app) when set, otherwise `github`, otherwise
+the first of `links` (for projects whose repository is private). Cards with a
 `links` list or an `app_url` use a stretched primary link so the whole card
 opens it while the pill links (Live app and Repository, for app cards) stay
 independently clickable; others wrap the whole card in a single anchor.
@@ -11,7 +12,7 @@ independently clickable; others wrap the whole card in a single anchor.
 {%- assign p = include.project -%}
 {%- assign show_thumb = p.thumb -%}
 {%- if include.compact -%}{%- assign show_thumb = false -%}{%- endif -%}
-{%- assign primary = p.app_url | default: p.github -%}
+{%- assign primary = p.app_url | default: p.github | default: p.links.first.url -%}
 {%- if p.links or p.app_url -%}
 <div class="project-card{% if show_thumb %} project-card--vertical{% endif %} project-card--linked">
   {% if show_thumb %}<div class="project-thumb"><img src="{{ p.thumb }}" alt="{{ p.thumb_alt }}" loading="lazy"></div>{% endif %}

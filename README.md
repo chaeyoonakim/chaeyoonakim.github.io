@@ -13,8 +13,6 @@ index.html               # homepage: hero, 01 Summary, 02 statement, 03 Projects
 writing.html             # writing index at /writing
 cv/
   index.html             # CV page at /cv
-  build_cv.py            # builds the PDF CV (not published)
-  Chaeyoon_Kim_CV.pdf    # downloadable CV
 _about/
   personal-statement.md  # text of the homepage's 02 section
 _projects/               # one Markdown file per project card (front matter only)
@@ -27,7 +25,7 @@ _layouts/
 assets/img/              # thumbnails and post images
 .github/workflows/ci.yml # build and content checks
 _config.yml              # site metadata, collections, plugins, analytics token
-Gemfile                  # Jekyll 4.3 + jekyll-feed, used by CI
+Gemfile                  # github-pages gem, for local preview
 .gitattributes           # keeps PDF and PNG files binary
 ```
 
@@ -51,7 +49,7 @@ Gemfile                  # Jekyll 4.3 + jekyll-feed, used by CI
 | Navigation, footer, styling | `_layouts/default.html` |
 | Projects | `_projects/` |
 | Writing | `_posts/` |
-| CV | `cv/index.html` and `cv/build_cv.py` |
+| CV | `cv/index.html` |
 
 In the statement, `###` headings become the small accent labels between paragraphs.
 
@@ -64,7 +62,7 @@ Add a file to `_projects/`. No change to `index.html` is needed.
 title: "Project title"
 period: "May 2026"                # shown on the card; use 'period', not 'date'
 context: "Hackathon · NHS"        # optional, shown after the period
-github: "https://github.com/chaeyoonakim/your-repo"   # must be a public repository
+github: "https://github.com/chaeyoonakim/your-repo"   # public repositories only; omit if private
 app_url: "https://your-app.example.com/"              # optional live app
 links:                                                # optional extra links
   - label: "Paper"
@@ -84,7 +82,7 @@ order: 4                          # position within the group, lowest first
 | `right` | "AI Engineering & ML" column |
 | `more` | "More projects" grid, shown without thumbnails |
 
-- The card opens `app_url` if set, otherwise `github`. With `app_url` it also shows "Live app" and "Repository" links.
+- The card opens `app_url` if set, otherwise `github`, otherwise the first of `links`. With `app_url` it also shows "Live app" and "Repository" links.
 - Thumbnails are shown cropped to fit. 840×360 works well.
 
 ## Writing
@@ -123,19 +121,11 @@ it describes a LinkedIn article.
 
 ## CV
 
-The CV has two sources, kept in step by hand:
+`cv/index.html` is the only public CV, at `/cv`.
 
-- `cv/index.html`, the full version at `/cv`
-- `cv/build_cv.py`, a condensed version that produces the PDF
-
-The PDF includes contact details and is public, both on the site and in this repository.
-
-After editing, rebuild the PDF from the repository root:
-
-```bash
-pip install reportlab
-python cv/build_cv.py
-```
+A PDF version and its script (`cv/build_cv.py`) are kept on the author's machine only. Both
+are listed in `.gitignore`, so they are not committed or published, and the PDF may differ
+from the web page.
 
 ## Preview, checks and deployment
 
@@ -146,17 +136,15 @@ bundle install
 bundle exec jekyll serve
 ```
 
-**CI** runs on pull requests to `main` and on pushes to `main`. It builds the site and checks that:
+**CI** runs on pull requests to `main` and on pushes to `main`. It builds the site with
+`actions/jekyll-build-pages`, the same builder GitHub Pages uses, and checks that:
 
 - the homepage exists and the statement is rendered
-- `/cv` and the PDF exist, and `build_cv.py` is not published
+- `/cv` exists
+- the PDF CV and its script have not been committed
 - every project `thumb` resolves
 
 **Deployment:** GitHub Pages publishes from the root of `main` after each merge.
-
-> **Version difference:** Pages builds this branch with its own Jekyll 3.10, while CI and the
-> local preview use Jekyll 4.3. A passing CI build does not prove the live build will look the
-> same, so check the live site after merging.
 
 ## License
 
