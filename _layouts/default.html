@@ -150,6 +150,46 @@
       color: var(--text);
     }
 
+    /* ABOUT — personal statement (content in _about/personal-statement.md) */
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+      gap: 4rem;
+      align-items: start;
+    }
+    .about-aside { position: sticky; top: 6rem; }
+    .about-aside .meta-grid { grid-template-columns: 1fr 1fr; }
+    .about-aside .meta-grid > div:last-child { grid-column: 1 / -1; }
+    .about-community { font-weight: 500; line-height: 1.6; }
+    .about-community a { color: inherit; text-decoration-color: var(--accent); }
+    .statement { max-width: 660px; }
+    .statement-label { margin-bottom: 1rem; }
+    .statement p {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .statement p + p { margin-top: 1rem; }
+    .statement > p:first-of-type {
+      font-size: 1.2rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+    .statement h3 {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 900px) {
+      .about-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about-aside { position: static; }
+    }
+
     /* CV PAGE */
     .cv-page {
       padding: 4rem 0;

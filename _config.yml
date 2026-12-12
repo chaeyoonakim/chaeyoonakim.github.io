@@ -13,5 +13,7 @@ collections:
   projects:
     output: false
     sort_by: order
+  about:
+    output: false
 
-exclude: ['README.md', 'Gemfile.lock', 'Gemfile', 'Rakefile', 'vendor', 'scripts']
+exclude: ['README.md', 'Gemfile.lock', 'Gemfile', 'Rakefile', 'vendor', 'cv/build_cv.py']

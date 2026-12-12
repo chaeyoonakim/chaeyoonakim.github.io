@@ -1,11 +1,11 @@
 """Build the downloadable CV PDF (assets/Chaeyoon_Kim_CV.pdf).
 
-The content mirrors cv.html, so update both when the CV changes.
+The content mirrors cv/index.html (the /cv page), so update both when the CV changes.
 
 Usage (from the repository root):
     pip install reportlab
-    python scripts/build_cv.py              # writes assets/Chaeyoon_Kim_CV.pdf
-    python scripts/build_cv.py out.pdf      # writes to another path
+    python cv/build_cv.py              # writes assets/Chaeyoon_Kim_CV.pdf
+    python cv/build_cv.py out.pdf      # writes to another path
 """
 import sys
 from reportlab.lib.pagesizes import A4
