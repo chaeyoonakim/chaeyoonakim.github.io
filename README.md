@@ -1,4 +1,4 @@
-# chaeyoonakim.github.io
+# GitHub Page
 
 Personal site of Chaeyoon Kim, a London-based Data Scientist and Certified AI Ethicist:
 summary, projects, CV and writing on data science, responsible AI
