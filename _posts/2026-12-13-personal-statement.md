@@ -1,8 +1,8 @@
 ---
-title: Personal statement
-# Shown in the #statement section of _includes/home.html. Update the "As of" date there
-# when this text changes. Write plain Markdown;
-# "###" headings become the small accent labels between paragraphs.
+layout: post
+type: reflection
+title: "Personal statement"
+date: 2026-12-13
 ---
 After 6.5 years as a semiconductor hardware engineer, I transitioned into data science and artificial intelligence to build technology that serves the public good. I completed my postgraduate studies in the UK, earning an MSc in Data Science with Distinction from City, University of London. I currently live in London and intend to build my long-term career here.
 

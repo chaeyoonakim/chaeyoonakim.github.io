@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "Four Knobs in My Text Preprocessing Pipeline (and What Each One Actually Does)"
 date: 2026-07-02
 categories: [nlp, data-analysis]

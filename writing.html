@@ -6,9 +6,28 @@ title: Writing
   <p class="section-label" style="margin-bottom:2rem;"><a href="/home" style="color:inherit;text-decoration:none;">← Home</a></p>
   <h1 class="cv-page-title">Thoughts on<br>data science.</h1>
 
+  {% assign projects = site.posts | where: "type", "project" %}
+  {% if projects.size > 0 %}
+  <p class="writing-sub-label">Project notes</p>
+  <div class="posts-grid">
+    {% for post in projects %}
+    <a class="post-card" href="{{ post.url }}">
+      <span class="post-meta">{{ post.date | date: "%b %d, %Y" }}</span>
+      <span class="post-card-title">{{ post.title }}</span>
+      {% if post.summary %}<span class="post-excerpt">{{ post.summary }}</span>
+      {% elsif post.excerpt %}<span class="post-excerpt">{{ post.excerpt | strip_html | truncate: 110 }}</span>{% endif %}
+      {% if post.tags and post.tags.size > 0 %}
+      <div class="post-tags">{% for tag in post.tags %}<span class="post-tag">{{ tag }}</span>{% endfor %}</div>
+      {% endif %}
+      <span class="post-arrow">↗</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
   {% assign reflections = site.posts | where: "type", "reflection" %}
   {% if reflections.size > 0 %}
-  <p class="writing-sub-label">Reflections &amp; project notes</p>
+  <p class="writing-sub-label">Reflections</p>
   <div class="posts-grid">
     {% for post in reflections %}
     <a class="post-card" href="{{ post.url }}">
@@ -25,13 +44,13 @@ title: Writing
   </div>
   {% endif %}
 
-  {% assign external_posts = site.posts | where_exp: "post", "post.type != 'reflection'" %}
+  {% assign external_posts = site.posts | where_exp: "post", "post.type == 'linkedin' or post.type == 'external'" %}
   {% if external_posts.size > 0 %}
   <p class="writing-sub-label">Talks &amp; articles</p>
   <div class="posts-grid">
     {% for post in external_posts %}
     <a class="post-card" href="{{ post.url }}">
-      <span class="post-meta">{{ post.date | date: "%b %d, %Y" }}</span>
+      <span class="post-meta">{{ post.date | date: "%b %d, %Y" }}{% if post.source %} · {{ post.source }}{% endif %}</span>
       <span class="post-card-title">{{ post.title }}</span>
       {% if post.excerpt %}<span class="post-excerpt">{{ post.excerpt | strip_html | truncate: 110 }}</span>{% endif %}
       <span class="post-arrow">↗</span>

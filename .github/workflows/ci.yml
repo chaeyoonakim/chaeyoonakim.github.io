@@ -22,9 +22,9 @@ jobs:
       - name: Check output exists
         run: test -f _site/index.html
 
-      - name: Check statement and CV page
+      - name: Check statement post and CV page
         run: |
-          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/index.html || { echo "Personal statement not rendered as HTML on the homepage"; exit 1; }
+          grep -q '<h3 id="looking-ahead">Looking ahead</h3>' _site/2026/12/13/personal-statement/index.html || { echo "Personal statement post not rendered as HTML"; exit 1; }
           test -f _site/home/index.html || { echo "/home page missing"; exit 1; }
           test -f _site/cv/index.html || { echo "/cv page missing"; exit 1; }
           test -f _site/projects/index.html || { echo "/projects page missing"; exit 1; }

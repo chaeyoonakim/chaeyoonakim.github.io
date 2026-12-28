@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "Predicting missed outpatient appointments: two case studies and what the evidence says"
 date: 2026-10-04
 summary: "A long-overdue write-up of my No. 10 hackathon DNA model, set alongside a review of a first-pass DNA model and the published evidence: what to check before trusting a score, what performance to expect, and how to pilot targeted calls safely."
