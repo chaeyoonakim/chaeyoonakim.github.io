@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "Where Regex Ends: Practical NER for PII in Free Text"
 date: 2026-07-17
 categories: [nlp, data-science]

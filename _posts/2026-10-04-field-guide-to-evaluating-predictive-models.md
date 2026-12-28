@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "What does an AUROC of 0.75 actually mean? A field guide to evaluating predictive models"
 date: 2026-10-04
 summary: "AUROC, PR-AUC, precision@k, calibration and net benefit, explained from first principles and tested with reproducible experiments: why the same AUROC can hide very different models, why PR-AUC falls with prevalence, and what a healthcare risk model should actually report."

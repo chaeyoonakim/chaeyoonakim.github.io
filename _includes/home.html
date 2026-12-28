@@ -50,10 +50,15 @@
   </div>
 </section>
 
-<section class="section" id="statement">
-  <p class="section-label">02 — As of December 2026</p>
-  {% assign statement = site.about | first %}
+{% comment %} One section per file in _about/, lowest "order" first. Numbering follows 01 Summary. {% endcomment %}
+{% assign entries = site.about | sort: "order" %}
+{% for entry in entries %}
+{% assign number = forloop.index | plus: 1 %}
+<section class="section" id="{{ entry.anchor | default: entry.slug }}">
+  <p class="section-label">{% if number < 10 %}0{% endif %}{{ number }} — {{ entry.label | default: entry.title }}</p>
   <article class="statement">
-    {{ statement.content | markdownify }}
+    {% if entry.heading %}<h2 class="section-heading">{{ entry.heading }}</h2>{% endif %}
+    {{ entry.content | markdownify }}
   </article>
 </section>
+{% endfor %}

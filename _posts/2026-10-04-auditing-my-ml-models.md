@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "Would my own models pass? Auditing five ML models against my evaluation checklist"
 date: 2026-10-04
 summary: "A model register of every trained machine-learning model in my public repositories, from MSc coursework to a hackathon DNA model, each re-read against the evaluation checklist from my AUROC guide. What held up, what didn't, and the backlog to fix it."

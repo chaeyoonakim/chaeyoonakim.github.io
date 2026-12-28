@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "NoteGuard: a One-Month Retro"
 date: 2026-07-10
 categories: [healthcare-ai, engineering, retrospective]

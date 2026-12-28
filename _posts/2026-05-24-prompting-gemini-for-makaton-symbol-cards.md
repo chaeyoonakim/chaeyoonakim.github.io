@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "Prompting Gemini to generate Makaton-style symbol cards"
 date: 2026-05-24
 summary: "What I learnt about prompt engineering for consistent, licensing-safe AAC symbol generation while building the Getting Started with Makaton choice board."

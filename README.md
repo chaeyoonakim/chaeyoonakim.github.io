@@ -1,7 +1,7 @@
-# chaeyoonakim.github.io
+# GitHub Page
 
 Personal site of Chaeyoon Kim, a London-based Data Scientist and Certified AI Ethicist:
-summary and personal statement, projects, CV and writing on data science, responsible AI
+summary, projects, CV and writing on data science, responsible AI
 and health data.
 
 Live at **https://chaeyoonakim.github.io**
@@ -18,11 +18,11 @@ cv/
 projects/
   index.html             # project cards at /projects
 _about/
-  personal-statement.md  # text of the homepage's 02 section
+  *.md                   # one homepage section each, after 01 Summary
 _projects/               # one Markdown file per project card (front matter only)
 _posts/                  # writing: on-site posts and redirect stubs
 _includes/
-  home.html              # landing page content: hero, 01 Summary, 02 statement
+  home.html              # landing page content: hero, 01 Summary, About sections
   project-card.html      # project card partial (Jekyll requires _includes at the root)
 _layouts/
   default.html           # page shell: all CSS, navigation, footer
@@ -38,10 +38,10 @@ Gemfile                  # github-pages gem, for local preview
 
 | Route | Source | Content |
 |-------|--------|---------|
-| `/home` and `/` | `_includes/home.html` | Hero with links, Summary (`#summary`), statement (`#statement`) |
+| `/home` and `/` | `_includes/home.html` | Hero with links, Summary (`#summary`), one section per `_about/` entry |
 | `/projects` | `projects/index.html` | Project cards from `_projects/`, in two columns plus "More projects" |
 | `/cv` | `cv/index.html` | Experience, projects, education, certifications, community |
-| `/writing` | `writing.html` | All writing, in two groups |
+| `/writing` | `writing.html` | All writing, in three sections |
 | `/:year/:month/:day/:title/` | `_posts/*.md` | One writing entry |
 | `/feed.xml` | `jekyll-feed` | Atom feed of posts |
 
@@ -51,13 +51,29 @@ Gemfile                  # github-pages gem, for local preview
 |-----------|------|
 | Name, tagline, hero buttons, skill tags | `_includes/home.html` (top section) |
 | Summary heading, text, community roles, key facts | `_includes/home.html` (`#summary`) |
-| Personal statement | `_about/personal-statement.md`, and the "As of" date in `_includes/home.html` |
+| About sections | `_about/` (see [About](#about)) |
 | Navigation, footer, styling | `_layouts/default.html` |
 | Projects | `_projects/` (cards), `projects/index.html` (page and column titles) |
 | Writing | `_posts/` |
 | CV | `cv/index.html` |
 
-In the statement, `###` headings become the small accent labels between paragraphs.
+## About
+
+Each file in `_about/` is one section on the homepage, numbered automatically from 02. The personal statement is a post in `_posts/`.
+
+```yaml
+---
+title: "Volunteering"
+order: 3                    # position on the page, lowest first
+label: "As of May 2027"     # optional; small label above the section, defaults to the title
+heading: "Large heading"    # optional
+anchor: volunteering        # optional; link target, defaults to the file name
+published: false            # optional; hides the section while drafting
+---
+Markdown text.
+```
+
+`###` headings become the small accent labels between paragraphs.
 
 ## Projects
 
@@ -93,14 +109,21 @@ order: 4                          # position within the group, lowest first
 
 ## Writing
 
-Add `_posts/YYYY-MM-DD-your-title.md`. The `type` field decides the group on `/writing`.
+Add `_posts/YYYY-MM-DD-your-title.md`. The `type` field decides the section on `/writing`.
 
-**On-site post** (`type: reflection`, listed under "Reflections & project notes"):
+| `type` | Section | Use for |
+|--------|---------|---------|
+| `project` | Project notes | Data science and project write-ups |
+| `reflection` | Reflections | Personal pieces and writing in Korean |
+| `linkedin` | Talks & articles | Articles on LinkedIn |
+| `external` | Talks & articles | Anything else published elsewhere |
+
+**On-site post** (`type: project` or `type: reflection`):
 
 ```yaml
 ---
 layout: post
-type: reflection
+type: project
 title: "Post title"
 date: 2026-05-25
 summary: "One line shown on the card and above the post."   # optional
@@ -108,7 +131,7 @@ tags: [python, nlp]                                        # optional
 ---
 ```
 
-**Link to something published elsewhere** (any other `type`, listed under "Talks & articles"):
+**Link to something published elsewhere** (`type: linkedin` or `type: external`):
 
 ```yaml
 ---
@@ -116,6 +139,7 @@ layout: post
 type: linkedin
 title: "Article title"
 date: 2026-04-28
+source: "LinkedIn"                                         # optional, shown after the date on the card
 redirect_to: https://www.linkedin.com/pulse/...
 redirect_note: "This poster was presented at a conference."  # optional
 redirect_label: "View poster ↗"                              # optional
@@ -145,7 +169,7 @@ bundle exec jekyll serve
 **CI** runs on pull requests to `main` and on pushes to `main`. It builds the site with
 `actions/jekyll-build-pages`, the same builder GitHub Pages uses, and checks that:
 
-- the landing page exists at `/` and `/home`, and the statement is rendered
+- the landing page exists at `/` and `/home`, and the personal statement post is rendered
 - `/cv` and `/projects` exist, and `/projects` lists the cards
 - the PDF CV and its script have not been committed
 - every project `thumb` resolves

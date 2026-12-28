@@ -150,7 +150,7 @@
       color: var(--text);
     }
 
-    /* SUMMARY (#summary) and STATEMENT (#statement, text in _about/personal-statement.md) */
+    /* SUMMARY (#summary) and ABOUT ENTRIES (one section per file in _about/) */
     .about-column { max-width: 720px; }
     .about-column .body-text { max-width: none; }
     .statement { max-width: 720px; }
@@ -159,12 +159,11 @@
       color: var(--muted);
       line-height: 1.8;
     }
-    .statement p + p { margin-top: 1rem; }
-    .statement > p:first-of-type {
-      font-size: 1.2rem;
-      line-height: 1.65;
-      color: var(--text);
-    }
+    .statement p + p, .statement ul + p { margin-top: 1rem; }
+    .statement .section-heading { margin-bottom: 2rem; }
+    .statement ul, .statement ol { margin: 1rem 0 0 1.5rem; }
+    .statement li { color: var(--muted); line-height: 1.8; margin-bottom: 0.4rem; }
+    .statement a { color: var(--accent); text-decoration: underline; }
     .statement h3 {
       font-size: 0.7rem;
       font-weight: 600;

@@ -1,6 +1,6 @@
 ---
 layout: post
-type: reflection
+type: project
 title: "From Build-in-a-Day to v1.1.0: Two Months of NHS Policy Navigator"
 date: 2026-07-08
 categories: [rag, engineering, retrospective]
