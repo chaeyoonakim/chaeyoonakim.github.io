@@ -44,7 +44,7 @@ title: Writing
   </div>
   {% endif %}
 
-  {% assign external_posts = site.posts | where_exp: "post", "post.type == 'linkedin' or post.type == 'external'" %}
+  {% assign external_posts = site.posts | where_exp: "post", "post.type != 'project'" | where_exp: "post", "post.type != 'reflection'" %}
   {% if external_posts.size > 0 %}
   <p class="writing-sub-label">Talks &amp; articles</p>
   <div class="posts-grid">
